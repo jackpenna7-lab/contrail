@@ -24,7 +24,7 @@ const html = `<!doctype html>
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="referrer" content="no-referrer">
 <title>Contrail</title>
-<link rel="preconnect" href="https://tiles.openfreemap.org"><link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="preconnect" href="https://tiles.openfreemap.org"><link rel="preconnect" href="https://cdn.jsdelivr.net"><link rel="preconnect" href="https://proxy.cors.dev" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.6.0/dist/maplibre-gl.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="app.css?v=${buildId}">

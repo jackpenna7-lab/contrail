@@ -85,7 +85,8 @@ const PROXIES = [
 let proxyOrder = PROXIES.map((p) => p.id);
 async function fetchT(url, ms = 9000, opt = {}) {
   const ac = new AbortController(); const t = setTimeout(() => ac.abort(), ms);
-  try { const r = await fetch(url, { ...opt, signal: ac.signal, cache: 'no-store' }); if (!r.ok) throw new Error('HTTP ' + r.status); return r; } finally { clearTimeout(t); }
+  const { cache = 'no-store', ...options } = opt;
+  try { const r = await fetch(url, { ...options, signal: ac.signal, cache }); if (!r.ok) throw new Error('HTTP ' + r.status); return r; } finally { clearTimeout(t); }
 }
 // d14: live-feed fetch + JSON parse + trimming runs in a Web Worker, so multi-MB sweep/OpenSky responses never block a frame
 const FEED_W = (() => { try {
@@ -247,7 +248,7 @@ async function buildStyle(kind) {
       layers: [{ id: 'sat', type: 'raster', source: 'sat', paint: { 'raster-saturation': -0.35, 'raster-brightness-max': 0.85, 'raster-contrast': 0.05 } }],
     };
   }
-  const r = await fetchT('https://tiles.openfreemap.org/styles/dark', 12000);
+  const r = await fetchT('https://tiles.openfreemap.org/styles/dark', 12000, { cache: 'default' });
   const st = await r.json();
   for (const l of st.layers) {
     if (l.id === 'background') l.paint['background-color'] = '#070708';
@@ -272,7 +273,10 @@ function planeIcon(size, fill, stroke) {
 }
 function initMap(style) {
   map = new maplibregl.Map({ container: 'map', style, center: startView.c, zoom: startView.z, attributionControl: { compact: true }, maxPitch: 70, dragRotate: true, fadeDuration: 0 });
-  map.on('load', () => { addLayers(); tick(); scheduleFetch(0); if (!location.hash.includes('nosweep')) setTimeout(startSweep, 2500); });
+  let trafficStarted = false;
+  const startTraffic = () => { if (trafficStarted) return; trafficStarted = true; tick(); scheduleFetch(0); if (!location.hash.includes('nosweep')) setTimeout(startSweep, 2500); };
+  map.on('style.load', () => { if (!map.getSource('ac')) addLayers(); startTraffic(); });
+  map.on('load', () => { if (!map.getSource('ac')) addLayers(); tick(); startTraffic(); });
   map.on('styledata', () => { if (map.isStyleLoaded() && !map.getSource('ac')) addLayers(); });
   map.on('moveend', () => { const c = map.getCenter(); store.set('view', { c: [c.lng, c.lat], z: map.getZoom() }); scheduleFetch(400); $('#r-north').style.transform = ''; });
   map.on('rotate', () => { $('#r-north').style.transform = `rotate(${-map.getBearing()}deg)`; });
@@ -604,7 +608,7 @@ function renderFlight(o) {
 }
 // transparent cut-out render of the actual 3D model + livery (lazy: loads the 3D engine in the background)
 const heroCache = new Map();
-const buildId = '3853743a9f57';
+const buildId = '2c4456a594d4';
 let runtime3DLoad;
 const runtimeScripts = new Map();
 function load3DScript(src) {
@@ -1004,7 +1008,9 @@ function wire() {
 
 async function boot() {
   wire();
-  if (location.protocol.startsWith('http')) { try { const r = await fetchT('./proxy?ping=1', 2500); localProxy = (await r.text()).includes('contrail'); } catch (e) { localProxy = false; } }
+  const host = location.hostname.toLowerCase();
+  const localHost = host === 'localhost' || host.endsWith('.localhost') || host.endsWith('.local') || host === '::1' || /^127\./.test(host) || /^10\./.test(host) || /^192\.168\./.test(host) || /^172\.(1[6-9]|2\d|3[01])\./.test(host);
+  if (location.protocol.startsWith('http') && localHost) { try { const r = await fetchT('./proxy?ping=1', 2500); localProxy = (await r.text()).includes('contrail'); } catch (e) { localProxy = false; } }
   if (typeof maplibregl === 'undefined') { setSrc('err', 'Map library failed to load — check your connection'); return; }
   let style;
   try { style = await buildStyle(S.mapStyle); } catch (e) { style = await buildStyle('satellite'); }
