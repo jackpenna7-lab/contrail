@@ -5079,7 +5079,7 @@ const PROXIES = [
   { id: 'direct', label: '', wrap: (u) => u, ok: (u) => !/adsb\.lol|adsb\.fi/.test(u) },
   { id: 'local', label: 'local proxy', wrap: (u) => './proxy?url=' + encodeURIComponent(u), ok: () => localProxy },
   { id: 'custom', label: 'your proxy', wrap: (u) => S.proxy.includes('{url}') ? S.proxy.replace('{url}', encodeURIComponent(u)) : S.proxy + encodeURIComponent(u), ok: () => !!S.proxy },
-  { id: 'corsdev', label: 'via cors.dev', wrap: (u) => 'https://proxy.cors.dev/' + u },
+  { id: 'corsdev', label: 'via cors.dev', wrap: (u) => 'https://proxy.cors.dev/?url=' + encodeURIComponent(u) },
   { id: 'corslol', label: 'via cors.lol', wrap: (u) => 'https://api.cors.lol/?url=' + encodeURIComponent(u) },
   { id: 'allorigins', label: 'via allorigins', wrap: (u) => 'https://api.allorigins.win/raw?url=' + encodeURIComponent(u) },
 ];
