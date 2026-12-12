@@ -691,8 +691,8 @@ function acarsCard(m, i = 0, compact = false) {
   const to = m.destinationAirport && /^[A-Z]{3,4}$/.test(m.destinationAirport) ? m.destinationAirport : (F.Route || '').split(' → ')[1] || '';
   const tm = isNaN(ts) ? '' : new Date(ts).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
   const meta = [['From → To', from || to ? `${from || '—'} → ${to || '—'}` : ''], ['Time', tm], ['Flight', flight], ['Tail', tail]].filter(([, x]) => x);
-  const extra = d.fields.filter(([k]) => k !== 'Route');
-  const tag = { red: 'Serious', yellow: 'Routine', green: 'Human' }[tone];
+  const extra = d.fields.filter(([k]) => k !== 'Route').map(([k, v]) => [k === 'Clearance' ? 'Instruction' : k, k === 'Clearance' ? plainInstruction(v) : v]);
+  const tag = { red: 'Needs attention', yellow: 'Routine', green: 'Crew note' }[tone];
   return `<article class="acard t-${tone} rv" data-id="${esc(String(m.id || ""))}" style="--i:${Math.min(i, 12)};--ac:${d.k.c}" data-art="${esc(hex)}|${esc(flight)}|${esc(tail)}">
     <div class="aart"></div>
     <button class="ahead" aria-expanded="false"><span class="aic">${acIcon(d.k.ic)}</span><span class="at"><b>${esc(hl)}</b><span class="asum">${esc(sum)}</span><span class="who"><i class="tone">${tag}</i>${!compact && flight ? esc(flight) + ' · ' : ''}${esc(d.k.t)}</span></span><time title="${esc(new Date(ts).toLocaleString())}">${ago(ts)}</time><svg class="chev" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg></button>
@@ -700,9 +700,9 @@ function acarsCard(m, i = 0, compact = false) {
       <p class="aplain"><small>In plain English</small>${esc(sum)}</p>
       ${meta.length ? `<dl class="ameta">${meta.map(([k, x]) => `<div><dt>${esc(k)}</dt><dd>${esc(x)}</dd></div>`).join('')}</dl>` : ''}
       ${d.body ? `<blockquote>${esc(d.body)}</blockquote>` : ''}
-      ${extra.length ? `<div class="rawh">Decoded</div><dl class="ameta dec">${extra.map(([k, x]) => `<div><dt>${esc(k)}</dt><dd>${esc(x)}</dd></div>`).join('')}</dl>` : ''}
+      ${extra.length ? `<div class="rawh">Message details</div><dl class="ameta dec">${extra.map(([k, x]) => `<div><dt>${esc(k)}</dt><dd>${esc(x)}</dd></div>`).join('')}</dl>` : ''}
       <p class="adesc"><b>${esc(d.k.t)}.</b> ${esc(d.k.d)}</p>
-      ${d.raw ? `<details class="rawd"><summary>Raw text${d.label ? ` · label ${esc(d.label)}` : ''}${via ? ` · ${esc(via)}` : ''}</summary><pre class="rawp">${esc(d.raw)}</pre></details>` : `<div class="rawnote">No text${d.label ? ` · label ${esc(d.label)}` : ''}${via ? ` · ${esc(via)}` : ''}</div>`}
+      ${d.raw ? `<details class="rawd"><summary>Original message${d.label ? ` · label ${esc(d.label)}` : ''}${via ? ` · ${esc(via)}` : ''}</summary><pre class="rawp">${esc(d.raw)}</pre></details>` : `<div class="rawnote">No text${d.label ? ` · label ${esc(d.label)}` : ''}${via ? ` · ${esc(via)}` : ''}</div>`}
       ${!compact && hex ? `<button class="aopen" data-hex="${esc(hex)}">Show this flight</button>` : ''}
     </div></div>
   </article>`;
@@ -768,7 +768,7 @@ async function pollAcars() {
   const ids = new Set(acarsBuf.map((m) => m.id)); let ok = 0;
   for (const g of got) if (g.status === 'fulfilled' && Array.isArray(g.value)) { ok++; for (const m of g.value) if (!ids.has(m.id)) { ids.add(m.id); acarsBuf.push(m); } } else if (g.status === 'rejected') acarsErr = g.reason && g.reason.message || 'error';
   if (ok) acarsErr = '';
-  // keep the rare human-written / serious messages across sessions (real messages, real timestamps) so the best ones accumulate
+  // keep the rare readable / serious messages across sessions (real messages, real timestamps) so the best ones accumulate
   try { const keep = JSON.parse(localStorage.getItem('contrail.acarsKeep') || '[]'); const kid = new Set(keep.map((m) => m.id)); let ch = false;
     for (const m of acarsBuf) { if (kid.has(m.id) || !m.text) continue; const d = decodeAcars(m); if (acarsHuman(d) || acarsTone(d, m) === 'red') { keep.push({ id: m.id, timestamp: m.timestamp, text: m.text, label: m.label, tail: m.tail, flightNumber: m.flightNumber, departingAirport: m.departingAirport, destinationAirport: m.destinationAirport, sourceType: m.sourceType, airframe: m.airframe && { icao: m.airframe.icao, tail: m.airframe.tail }, _kept: 1 }); kid.add(m.id); ch = true; } }
     if (ch) localStorage.setItem('contrail.acarsKeep', JSON.stringify(keep.sort((a, b) => (a.timestamp < b.timestamp ? 1 : -1)).slice(0, 250)));
@@ -779,9 +779,9 @@ async function pollAcars() {
   acarsTimer = setTimeout(pollAcars, tab === 'acars' ? 20000 : 45000);
 }
 function renderAcarsTab() {
-  openPanel(`<div class="ph rv" style="--i:0">Messages</div><p class="psub rv" style="--i:1">Live aircraft datalink (ACARS) from volunteer receivers on airframes.io, translated into plain English. Tap a message to read it in full.</p>
-  <div class="chips rv" style="--i:2" id="acchips"><button data-f="all">Best first</button><button data-f="red"><i class="dot r"></i>Serious</button><button data-f="green"><i class="dot g"></i>Human</button><button data-f="yellow"><i class="dot y"></i>Routine</button><button data-f="view">In view</button></div>
-  <label class="field" style="margin-top:0"><input id="acq" placeholder="Filter by flight, tail or text"></label><div id="aclist"></div>`, 'acars');
+  openPanel(`<div class="ph rv" style="--i:0">Messages</div><p class="psub rv" style="--i:1">Live aircraft text messages (ACARS) heard by volunteer receivers. Contrail explains common aviation terms; some private airline codes can’t be translated.</p>
+  <div class="chips rv" style="--i:2" id="acchips"><button data-f="all">Best first</button><button data-f="red"><i class="dot r"></i>Needs attention</button><button data-f="green"><i class="dot g"></i>Crew note</button><button data-f="yellow"><i class="dot y"></i>Routine</button><button data-f="view">In view</button></div>
+  <label class="field" style="margin-top:0"><input id="acq" placeholder="Search flight, aircraft, or message"></label><div id="aclist"></div>`, 'acars');
   $$('#acchips button').forEach((b) => { b.classList.toggle('on', b.dataset.f === acarsFilter); b.onclick = () => { acarsFilter = b.dataset.f; $$('#acchips button').forEach((x) => x.classList.toggle('on', x === b)); renderAcarsList(); }; });
   $('#acq').oninput = renderAcarsList;
   renderAcarsList(); pollAcars();
@@ -802,8 +802,8 @@ function renderAcarsList() {
   const nH = L.filter((x) => acarsHuman(x.d)).length;
   const openIds = new Set([...el.querySelectorAll('.acard.open')].map((c) => c.dataset.id)); const codedOpen = !!el.querySelector('.acoded[open]'); const st = el.closest('.pbody, #panel') ; const sc = st ? st.scrollTop : 0; const fresh = !el.children.length;
   el.innerHTML = (main.map((x, i) => acarsCard(x.m, i, false)).join('') || '<div class="empty">Nothing matches yet.</div>')
-    + (coded.length ? `<details class="acoded"><summary>Coded data · ${coded.length} machine messages</summary>${coded.slice(0, 40).map((x, i) => acarsCard(x.m, i, false)).join('')}</details>` : '')
-    + `<p class="muted src">Updated ${ago(Date.parse(acarsBuf[0].timestamp))} · ${acarsBuf.length} messages buffered · ${nH} human-written · ${coded.length} coded</p>`;
+    + (coded.length ? `<details class="acoded"><summary>Automatic messages · ${coded.length} updates</summary>${coded.slice(0, 40).map((x, i) => acarsCard(x.m, i, false)).join('')}</details>` : '')
+    + `<p class="muted src">Updated ${ago(Date.parse(acarsBuf[0].timestamp))} · ${acarsBuf.length} messages loaded · ${nH} readable · ${coded.length} automatic</p>`;
   if (codedOpen) { const dd = el.querySelector('.acoded'); if (dd) dd.open = true; }
   if (!fresh) { el.querySelectorAll('.acard.rv').forEach((c) => c.classList.remove('rv')); el.querySelectorAll('.acard').forEach((c) => { if (openIds.has(c.dataset.id)) { c.classList.add('open'); c.querySelector('.ahead').setAttribute('aria-expanded', true); } }); if (st) st.scrollTop = sc; }
   queueArt(el);

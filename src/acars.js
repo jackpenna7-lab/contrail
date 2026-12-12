@@ -1,19 +1,19 @@
 // ---------------- ACARS decoding: plain-English type + key fields ----------------
 const ACARS_KIND = {
-  pos: { t: 'Position report', d: 'The aircraft automatically reporting where it is, its altitude and often fuel or ETA.', ic: 'pin', c: '#64d2ff' },
-  oooi: { t: 'Gate & runway times (OOOI)', d: 'Out of the gate, Off the runway, On the runway, In at the gate — the airline’s automatic block times.', ic: 'clock', c: '#ffd60a' },
-  eta: { t: 'Arrival estimate', d: 'An updated estimated time of arrival sent to the airline.', ic: 'clock', c: '#ffd60a' },
-  wx: { t: 'Weather', d: 'Airport weather (METAR/TAF) or winds aloft requested by or sent to the crew.', ic: 'cloud', c: '#a2c4ff' },
-  atis: { t: 'Digital ATIS', d: 'The airport’s automatic information broadcast: weather, active runways and notices, delivered as text.', ic: 'tower', c: '#bf5af2' },
-  cpdlc: { t: 'Pilot ↔ ATC datalink (CPDLC)', d: 'Text clearances and requests between the pilots and air traffic control instead of voice.', ic: 'tower', c: '#bf5af2' },
-  adsc: { t: 'ATC position contract (ADS-C)', d: 'Automatic position and intent reports sent to oceanic air traffic control.', ic: 'pin', c: '#64d2ff' },
-  media: { t: 'Datalink status', d: 'The aircraft’s radio says which link it is using (VHF, satellite or HF) and whether it was gained or lost.', ic: 'wave', c: '#8e8e93' },
-  ping: { t: 'Link keep-alive', d: 'An automatic “still here” message that keeps the datalink connection open. No content.', ic: 'wave', c: '#8e8e93' },
-  maint: { t: 'Maintenance / engine data', d: 'Automatic engine performance or fault data sent to the airline’s maintenance team.', ic: 'gear', c: '#ff9f0a' },
-  ops: { t: 'Airline operations', d: 'An airline-defined message between the aircraft and its operations centre (load sheets, fuel, crew info…).', ic: 'doc', c: '#30d158' },
-  text: { t: 'Crew message', d: 'Free-text message between the crew and the airline (like a text message).', ic: 'chat', c: '#30d158' },
-  status: { t: 'Flight status', d: 'Departure, delay or flight-plan status update for the airline.', ic: 'doc', c: '#30d158' },
-  other: { t: 'Datalink message', d: 'An airline- or vendor-specific message. Its format isn’t publicly documented.', ic: 'doc', c: '#8e8e93' },
+  pos: { t: 'Aircraft location update', d: 'An automatic message with the aircraft’s location, height, and sometimes fuel or arrival time.', ic: 'pin', c: '#64d2ff' },
+  oooi: { t: 'Departure or arrival time', d: 'Automatic times for leaving the gate, taking off, landing, and reaching the gate.', ic: 'clock', c: '#ffd60a' },
+  eta: { t: 'Arrival time update', d: 'A new estimate of when the aircraft will arrive.', ic: 'clock', c: '#ffd60a' },
+  wx: { t: 'Weather report', d: 'Airport or in-flight weather sent to or requested by the crew.', ic: 'cloud', c: '#a2c4ff' },
+  atis: { t: 'Airport information (ATIS)', d: 'An automatic airport update with weather, active runways, and notices.', ic: 'tower', c: '#bf5af2' },
+  cpdlc: { t: 'Message with air traffic control', d: 'Pilots and controllers exchange instructions and requests by text.', ic: 'tower', c: '#bf5af2' },
+  adsc: { t: 'Oceanic location report', d: 'An automatic location and route update sent to air traffic control over the ocean.', ic: 'pin', c: '#64d2ff' },
+  media: { t: 'Aircraft radio status', d: 'Shows whether the aircraft connected to or lost a radio link, such as ground radio or satellite.', ic: 'wave', c: '#8e8e93' },
+  ping: { t: 'Automatic connection check', d: 'A brief automatic message that checks the radio connection. It contains no conversation.', ic: 'wave', c: '#8e8e93' },
+  maint: { t: 'Aircraft health report', d: 'Automatic engine or equipment information sent to the airline’s maintenance team.', ic: 'gear', c: '#ff9f0a' },
+  ops: { t: 'Airline operations update', d: 'An automatic update for airline staff, such as fuel, baggage, or crew information.', ic: 'doc', c: '#30d158' },
+  text: { t: 'Crew or airline message', d: 'A written message between the crew and airline staff.', ic: 'chat', c: '#30d158' },
+  status: { t: 'Flight update', d: 'An update about departure, delay, or flight-plan status.', ic: 'doc', c: '#30d158' },
+  other: { t: 'Airline data message', d: 'An airline-specific message. Some private airline codes cannot be translated.', ic: 'doc', c: '#8e8e93' },
 };
 const ACARS_ICONS = {
   pin: '<path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3" fill="currentColor" stroke="none"/>',
@@ -70,13 +70,12 @@ function decodeAcars(m) {
   else if (human) kind = 'text';
   else if (raw) kind = 'ops';
   if (lat != null) f.push(['Position', `${Math.abs(lat).toFixed(2)}°${lat >= 0 ? 'N' : 'S'} ${Math.abs(lon).toFixed(2)}°${lon >= 0 ? 'E' : 'W'}`]);
-  if (alt) f.push(['Altitude', alt >= 18000 ? 'FL' + Math.round(alt / 100) : fmtInt(alt) + ' ft']);
+  if (alt) f.push(['Altitude', fmtInt(alt) + ' feet']);
   if (eta && hhmm(eta[1])) f.push(['ETA', hhmm(eta[1])]);
-  if (fob) f.push(['Fuel on board', fmtInt(+fob[1]) + (+fob[1] > 2000 ? ' lb/kg' : '')]);
+  if (fob) f.push(['Fuel on board', fmtInt(+fob[1]) + ' (unit not provided)']);
   if (sat) f.push(['Outside air', sat[1].replace(/^M/, '−').replace(/^P/, '+') + ' °C']);
   if (aps.length >= 2 && kind !== 'atis') f.push(['Route', aps[0] + ' → ' + aps[aps.length - 1]]); else if (aps.length === 1) f.push([kind === 'atis' ? 'Airport' : 'Airport', aps[0]]);
-  if ((kind === 'text' || kind === 'cpdlc') && raw) body = txt.replace(/\s+/g, ' ').slice(0, 280);
-  if (kind === 'wx') { const me = raw.match(/(METAR|TAF)[^\n]{10,160}/i); if (me) body = me[0]; }
+  if (kind === 'text' || kind === 'cpdlc' || kind === 'wx') body = '';
   return { kind, k: ACARS_KIND[kind], fields: f.slice(0, 5), body, raw, txt, label: L };
 }
 // ---------------- one-line plain-English headline, derived only from the message itself ----------------
@@ -122,12 +121,14 @@ function acarsHeadline(d0, m) {
   const ap1 = (F.Airport || (F.Route || '').split(' → ').pop() || dest || '').trim();
   const fob = T.match(/\bFOB\s?(\d{3,6})\b/);
   const R = d.raw.trim();
+  if (d.kind === 'media') return !F.Status ? 'Automatic radio connection update' : F.Status === 'Lost' ? 'Aircraft lost its connection on ' + radioLink(F.Link) : 'Aircraft connected using ' + radioLink(F.Link);
+  if (d.kind === 'cpdlc' && R) return acarsCpdlcPlain(d, m).replace(/\.$/, '');
   if (d.kind !== 'ping' && !R) return 'Empty datalink frame';
   if (/^RESREQ\b/.test(T)) return 'Asking the ground to resend a message';
   if (d.label === 'SQ') { const g = T.match(/^0\dX[AS]([A-Z]{3})([A-Z]{4})/); const a = g && AIRPORTS.find((x) => x[1] === g[1] || x[0] === g[2]); return `Ground radio station check-in${a ? ' · ' + a[3] : g ? ' · ' + g[1] : ''}`; }
-  if (/^[0-9A-F]{24,}$/.test(T.replace(/\s/g, ''))) return 'Binary data (unreadable)';
-  if (d.kind === 'media' && !F.Status) return 'Compressed datalink data';
-  if (/\.CR1\./.test(T)) return 'Logging on to ATC datalink'; if (/\.CC1\./.test(T)) return 'ATC datalink connected'; if (/\.DR1\./.test(T)) return 'Logged off ATC datalink';
+  if (/^[0-9A-F]{24,}$/.test(T.replace(/\s/g, ''))) return 'Automatic coded message (contents unavailable)';
+  if (d.kind === 'media' && !F.Status) return 'Automatic radio connection update';
+  if (/\.CR1\./.test(T)) return 'Connecting to air traffic control'; if (/\.CC1\./.test(T)) return 'Connected to air traffic control'; if (/\.DR1\./.test(T)) return 'Disconnected from air traffic control';
   if (d.kind !== 'pos' && !readable(R) && (R.replace(/[^0-9]/g, '').length / Math.max(1, R.replace(/\s/g, '').length)) > 0.55) return 'Numeric airline data (coded)';
   switch (d.kind) {
     case 'ping': return 'Radio check-in, nothing said';
@@ -197,7 +198,9 @@ function acarsSummary(d, m, hl) {
 }
 // ---------------- plain-English decoder: one readable sentence for every message ----------------
 const ABBR2 = { PAX: 'passengers', PSGR: 'passenger', PSGRS: 'passengers', ETA: 'ETA', ETD: 'ETD', WX: 'weather', MX: 'maintenance', MTC: 'maintenance', MAINT: 'maintenance', RTN: 'return', RTRN: 'return', PLS: 'please', PLZ: 'please', PLSE: 'please', ACFT: 'aircraft', 'A/C': 'aircraft', AC: 'aircraft', THX: 'thanks', TKS: 'thanks', THKS: 'thanks', TNX: 'thanks', RGDS: 'regards', BRGDS: 'best regards', REQ: 'request', RQST: 'request', REQST: 'request', ADV: 'advise', ADVS: 'advise', INFO: 'info', INOP: 'inoperative', 'U/S': 'unserviceable', FA: 'flight attendant', FAS: 'flight attendants', CA: 'captain', CAPT: 'captain', FO: 'first officer', 'F/O': 'first officer', DISP: 'dispatch', DSPTCH: 'dispatch', OPS: 'operations', OPNS: 'operations', FLT: 'flight', FLTS: 'flights', ARR: 'arrival', ARVL: 'arrival', DEP: 'departure', DEPT: 'departure', DEST: 'destination', ALTN: 'alternate', APT: 'airport', ARPT: 'airport', RWY: 'runway', TWY: 'taxiway', GTE: 'gate', GT: 'gate', CONN: 'connection', CNX: 'connection', CNXN: 'connection', CONX: 'connections', MINS: 'minutes', MIN: 'minutes', HRS: 'hours', HR: 'hour', APPROX: 'approximately', APX: 'approximately', ABT: 'about', 'W/': 'with', WO: 'without', 'W/O': 'without', BTW: 'by the way', ASAP: 'as soon as possible', NLT: 'no later than', OTP: 'on-time performance', FOB: 'fuel on board', FUEL: 'fuel', LBS: 'lb', KGS: 'kg', WT: 'weight', WGT: 'weight', TOW: 'take-off weight', ZFW: 'zero-fuel weight', TURB: 'turbulence', CHOP: 'light chop', RIDE: 'ride', RPT: 'report', RPTS: 'reports', MOD: 'moderate', SEV: 'severe', LGT: 'light', OCNL: 'occasional', CONT: 'continuous', CB: 'thunderstorm', CBS: 'thunderstorms', TSTM: 'thunderstorm', TS: 'thunderstorms', ICG: 'icing', DLY: 'delay', DLYD: 'delayed', DLA: 'delay', CXL: 'cancel', CNL: 'cancel', CXLD: 'cancelled', ACK: 'acknowledged', AFF: 'affirmative', NEG: 'negative', ROGER: 'roger', WILCO: 'will comply', UNA: 'unable', STBY: 'stand by', ATC: 'ATC', ATIS: 'ATIS', CLR: 'clearance', CLNC: 'clearance', CLRD: 'cleared', SQK: 'squawk', XPDR: 'transponder', FREQ: 'frequency', ENG: 'engine', ENGS: 'engines', APU: 'APU', HYD: 'hydraulic', ELEC: 'electrical', LDG: 'landing', TO: 'to', TKOF: 'take-off', TOGA: 'go-around power', GA: 'go-around', WC: 'wheelchair', WCHR: 'wheelchair', UMNR: 'unaccompanied minor', UM: 'unaccompanied minor', MAAS: 'meet & assist', LAV: 'lavatory', LAVS: 'lavatories', GALLEY: 'galley', CATER: 'catering', CTRING: 'catering', BEV: 'beverages', BEVS: 'beverages', BKFST: 'breakfast', CREW: 'crew', CRW: 'crew', SKED: 'schedule', SCHED: 'schedule', ENRT: 'en route', ENR: 'en route', POSS: 'possible', PROB: 'probably', ACCT: 'account', NBR: 'number', NR: 'number', NO: 'no', TMRW: 'tomorrow', TDY: 'today', TNGT: 'tonight', YDAY: 'yesterday', AGN: 'again', ANY1: 'anyone', SMTHG: 'something', U: 'you', UR: 'your', R: 'are', B4: 'before', GD: 'good', NITE: 'night', LOL: 'lol' };
+Object.assign(ABBR2, { ETA: 'expected arrival time', ETD: 'expected departure time', INOP: 'out of service', 'U/S': 'out of service', ROGER: 'message received', ATC: 'air traffic control', ATIS: 'airport information', SQK: 'radar code', WILCO: 'will follow the instruction', STBY: 'wait' });
 function expandText(t) {
+  t = String(t || '').replace(/\bFL\s*(\d{3})\b/gi, (_, n) => (Number(n) * 100).toLocaleString('en-US') + ' feet');
   return t.replace(/\s+/g, ' ').trim().split(' ').map((w0) => { const m = w0.match(/^([^A-Za-z0-9\/]*)([A-Za-z0-9\/]+?)([.,!?:;)]*)$/); if (!m) return w0.toLowerCase(); const [, a, w, z] = m; const U = w.toUpperCase();
     if (ABBR2[U] != null) return a + ABBR2[U] + z;
     if (/^[A-Z]{4}$/.test(U) && AIRPORTS.some((x) => x[0] === U)) return a + apCity(U) + z;
@@ -211,6 +214,34 @@ function whoOf(m) {
   const code = b ? b[1] : a && IATA2ICAO[a[1]]; const num = (b || a || [])[2];
   if (code && LIVERIES[code] && num) return LIVERIES[code].n.replace(/ (Air ?Lines|Airlines|Airways|Air Lines)$/i, '') + ' ' + (+num);
   return fn || t || 'this aircraft';
+}
+function plainAltitude(value) {
+  const s = String(value || '').trim(); const m = s.match(/^(FL\s*)?(\d{3}|\d{4,5})$/i); if (!m) return s;
+  const n = Number(m[2]); const feet = m[1] || m[2].length === 3 ? n * 100 : n; return feet.toLocaleString('en-US') + ' feet';
+}
+function plainInstruction(value) {
+  const s = String(value || '').toUpperCase(); const c = s.match(/\b(CLIMB TO|DESCEND TO|MAINTAIN)\s+(FL\s?\d{3}|\d{3,5})/);
+  if (c) return ({ 'CLIMB TO': 'go up to', 'DESCEND TO': 'go down to', MAINTAIN: 'stay at' })[c[1]] + ' ' + plainAltitude(c[2]);
+  const ct = s.match(/CONTACT ([A-Z ]+?)\s(\d{3}\.\d{1,3})/); if (ct) return 'switch to air traffic control radio frequency ' + ct[2] + ' MHz';
+  const dr = s.match(/PROCEED DIRECT TO ([A-Z0-9]+)/); if (dr) return 'fly directly to waypoint ' + dr[1];
+  if (/^WILCO/.test(s)) return 'the crew will follow the instruction';
+  if (/^UNABLE/.test(s)) return 'the crew cannot follow the instruction';
+  if (/^ROGER/.test(s)) return 'the crew received the message';
+  return s.toLowerCase();
+}
+function acarsCpdlcPlain(d, m) {
+  const T = String(d.txt || d.raw || '').toUpperCase(); const who = whoOf(m);
+  const c = T.match(/\b(CLIMB TO|DESCEND TO|MAINTAIN)\s+(FL\s?\d{3}|\d{3,5})/);
+  if (c) return 'Air traffic control told ' + who + ' to ' + plainInstruction(c[0]) + '.';
+  const ct = T.match(/CONTACT ([A-Z ]+?)\s(\d{3}\.\d{1,3})/);
+  if (ct) return 'Air traffic control told ' + who + ' to ' + plainInstruction(ct[0]) + '.';
+  const dr = T.match(/PROCEED DIRECT TO ([A-Z0-9]+)/);
+  if (dr) return 'Air traffic control cleared ' + who + ' to ' + plainInstruction(dr[0]) + '.';
+  if (/\bWILCO\b/.test(T)) return 'The crew told air traffic control they will follow the instruction.';
+  if (/\bUNABLE\b/.test(T)) return 'The crew told air traffic control they cannot follow the instruction.';
+  if (/\bROGER\b/.test(T)) return 'The crew confirmed they received the message.';
+  if (/\bREQ|REQUEST\b/.test(T)) return 'The crew sent a request to air traffic control.';
+  return 'Text message between ' + who + ' and air traffic control: ' + expandText(d.txt || d.raw).slice(0, 160);
 }
 const ATA = { 21: 'air conditioning/pressurisation', 22: 'autoflight', 23: 'communications', 24: 'electrical power', 25: 'cabin equipment', 26: 'fire protection', 27: 'flight controls', 28: 'fuel system', 29: 'hydraulics', 30: 'ice & rain protection', 31: 'indicating/recording', 32: 'landing gear', 33: 'lights', 34: 'navigation', 35: 'oxygen', 36: 'pneumatics', 38: 'water/waste', 45: 'central maintenance', 46: 'information systems', 49: 'APU', 52: 'doors', 71: 'engine', 72: 'engine', 73: 'engine fuel control', 74: 'ignition', 75: 'engine air', 76: 'engine controls', 77: 'engine indicating', 78: 'exhaust/reversers', 79: 'engine oil', 80: 'starting' };
 function metarPlain(s) {
@@ -226,7 +257,10 @@ function metarPlain(s) {
 }
 function acarsPlain(d, m) { const s = acarsPlain0(d, m); return s.charAt(0).toUpperCase() + s.slice(1); }
 function acarsPlain0(d, m) {
+  if (d.kind === 'cpdlc') return acarsCpdlcPlain(d, m);
   const T = (d.txt || d.raw || '').toUpperCase(); const F = Object.fromEntries(d.fields); const who = whoOf(m); const ts = Date.parse(m.timestamp);
+  if (d.kind === 'media') return !F.Status ? 'Automatic update about the aircraft’s radio connection.' : F.Status === 'Lost' ? 'The aircraft lost its connection on ' + radioLink(F.Link) + '.' : 'The aircraft connected using ' + radioLink(F.Link) + '.';
+  if (d.kind === 'maint') return 'Automatic aircraft health report from ' + who + '. The equipment codes are intended for airline maintenance and cannot be translated here.';
   const dest = m.destinationAirport && /^[A-Z]{4}$/.test(m.destinationAirport) ? apCity(m.destinationAirport) : (F.Route || '').split(' → ')[1] ? apCity(F.Route.split(' → ')[1]) : null;
   const orig = m.departingAirport && /^[A-Z]{4}$/.test(m.departingAirport) ? apCity(m.departingAirport) : null;
   const gate = T.match(/\bGATE\s?([A-Z]?\d{1,3}[A-Z]?)\b/); const rwy = T.match(/\b(?:RWY|RUNWAY)\s?(\d{2}[LRC]?)\b/);
