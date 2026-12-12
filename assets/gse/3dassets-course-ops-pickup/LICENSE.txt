@@ -1,0 +1,14 @@
+This 3D model was downloaded for Heidi's private offline flight app Contrail.
+
+Metadata:
+Title: Course operations pickup with light bar (Endurance and GT Race Cars and Paddock)
+Source page: https://3dassets.dev/assets/endurance-and-gt-paddock-course-pickup-fddb91d6
+Download URL: https://cdn.3dassets.dev/assets/14958/v1/model.glb
+Author: 3D Assets (https://3dassets.dev/u/3dassets)
+License: CC0 1.0 Universal (no attribution required)
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Format: GLB (glTF 2.0 binary). Typically untextured stylized/flat-colour geometry; often uses KHR_mesh_quantization, not meshopt/KTX2.
+Triangle count: 7,884
+Notes: Course-operations pickup with a light bar, from a racing paddock pack. Closest CC0 stand-in found for a follow-me car; it is not a purpose-built airport follow-me vehicle. AI-generated (contributor-reported: Claude Fable 5.1).
+Downloaded: 2026-11-16 (America/Chicago)
+Description: Course operations pickup with light bar with original generic endurance racing construction.

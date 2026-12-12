@@ -1,0 +1,15 @@
+This 3D model was downloaded for Heidi's private offline flight app Contrail.
+
+Metadata:
+Title: Fire Engine
+Source page: https://tevy.dev/models/fire-engine
+Download URL: https://tevy.dev/models/fire-engine/v1/lod0.glb
+Author: tevy (https://tevy.dev)
+License: CC0 1.0 Universal (public domain, no attribution required)
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Format: GLB (glTF 2.0 binary). LODs 0-2 included. Uses EXT_meshopt_compression and KHR_texture_basisu (KTX2); three.js needs MeshoptDecoder and KTX2Loader.
+Triangle count: LOD0 72,922
+Notes: City fire engine with turntable ladder (stand-in for airport ARFF truck; not a purpose-built ARFF). Units: metres, +Y up, +Z forward. Moving parts: door_FL, door_FR, door_RL, door_RR, wheel_FL, wheel_FR, wheel_ML, wheel_MR, wheel_RL, wheel_RR, ladder_turntable, ladder_base, ladder_fly_1, ladder_fly_2, ladder_fly_3, lift_ram_L_barrel, lift_ram_L_rod, lift_ram_R_barrel, lift_ram_R_rod, shutter_L1, shutter_L2, shutter_L3, shutter_L4, shutter_L5, shutter_L6, shutter_R1, shutter_R2, shutter_R3, shutter_R4, shutter_R5, shutter_R6.
+Downloaded: 2026-11-16 (America/Chicago)
+Category: vehicles
+Description: Generic three-axle fire engine with a turntable ladder, about 10.5 m long, 2.5 m wide and 3.6 m tall. Red crew cab and locker body with aluminium roller shutters, a four-section ladder stowed over the cab, hose reels at the rear and blue warning lights, with light road grime.

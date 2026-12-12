@@ -1,0 +1,14 @@
+This 3D model was downloaded for Heidi's private offline flight app Contrail.
+
+Metadata:
+Title: Wheel Chock And Cone Set (Airport Terminal and Ground Operations)
+Source page: https://3dassets.dev/assets/airport-terminal-and-ground-operations-wheel-chock-and-616e7ea8
+Download URL: https://cdn.3dassets.dev/assets/26083/v1/model.glb
+Author: 3D Assets (https://3dassets.dev/u/3dassets)
+License: CC0 1.0 Universal (no attribution required)
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Format: GLB (glTF 2.0 binary). Typically untextured stylized/flat-colour geometry; often uses KHR_mesh_quantization, not meshopt/KTX2.
+Triangle count: 412
+Notes: Stylized wheel chocks and safety cones. AI-generated (contributor-reported: Claude Fable 5.1).
+Downloaded: 2026-11-16 (America/Chicago)
+Description: Landing gear chock and cone set: a linked pair of moulded amber chocks with grip plates and a pull rope, and two square-based traffic cones with reflective collars, arranged as they are placed at a wheel. Dimensions 2.38 x 0.69 x 1.33 m (X x Y x Z). Origin at the group footprint centre on the ground; the cones stand on the +Z side. Metres, +Y up, +Z front. Airside stylized palette of eight flat colours, no textures required. Static geometry; no rig, collision or navigation data.

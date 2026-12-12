@@ -1,0 +1,15 @@
+This 3D model was downloaded for Heidi's private offline flight app Contrail.
+
+Metadata:
+Title: Passenger Stairs Truck
+Source page: https://tevy.dev/models/airstair-truck
+Download URL: https://tevy.dev/models/airstair-truck/v1/lod0.glb
+Author: tevy (https://tevy.dev)
+License: CC0 1.0 Universal (public domain, no attribution required)
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Format: GLB (glTF 2.0 binary). LODs 0-2 included. Uses EXT_meshopt_compression and KHR_texture_basisu (KTX2); three.js needs MeshoptDecoder and KTX2Loader.
+Triangle count: LOD0 46,578
+Notes: Self-propelled passenger stairs truck. Units: metres, +Y up, +Z forward. Moving parts: stair, platform, door_cab, stair_ram_L_barrel, stair_ram_L_rod, stair_ram_R_barrel, stair_ram_R_rod, stabiliser_L_barrel, stabiliser_L_rod, stabiliser_R_barrel, stabiliser_R_rod, wheel_FL, wheel_FR, wheel_RL, wheel_RR.
+Downloaded: 2026-11-16 (America/Chicago)
+Category: vehicles
+Description: Generic self-propelled passenger stairs truck, about 6.6 m long and 2.3 m wide, with the stairs raised to a 3.3 m airliner door. White stairs and cab on a dark grey chassis, with railings, a glazed canopy over the top platform and lifting rams, worn by daily boarding.

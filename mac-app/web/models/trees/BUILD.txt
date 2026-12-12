@@ -1,0 +1,6 @@
+island_tree_02 LOD0: wood 8764 tris, leaves 97152 tris (from 357469/714744), height 3.4 m, 4.17 MB
+island_tree_02 LOD1: wood 1348 tris, leaves 9336 tris (from 357469/714744), height 3.4 m, 0.42 MB
+tree_small_02 LOD0: wood 8981 tris, leaves 94710 tris (from 123107/1939380), height 4.6 m, 4.26 MB
+tree_small_02 LOD1: wood 1375 tris, leaves 8823 tris (from 123107/1939380), height 4.6 m, 0.40 MB
+fir_tree_01 LOD0: wood 6590 tris, leaves 99336 tris (from 59420/446074), height 14.5 m, 5.70 MB
+fir_tree_01 LOD1: wood 1103 tris, leaves 14193 tris (from 59420/446074), height 14.5 m, 0.77 MB

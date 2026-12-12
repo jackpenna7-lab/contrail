@@ -1,0 +1,14 @@
+This 3D model was downloaded for Heidi's private offline flight app Contrail.
+
+Metadata:
+Title: Catering Truck (Airport Terminal and Ground Operations)
+Source page: https://3dassets.dev/assets/airport-terminal-and-ground-operations-catering-truck-5050d392
+Download URL: https://cdn.3dassets.dev/assets/26066/v1/model.glb
+Author: 3D Assets (https://3dassets.dev/u/3dassets)
+License: CC0 1.0 Universal (no attribution required)
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Format: GLB (glTF 2.0 binary). Typically untextured stylized/flat-colour geometry; often uses KHR_mesh_quantization, not meshopt/KTX2.
+Triangle count: 1,848
+Notes: Stylized aircraft catering truck. AI-generated (contributor-reported: Claude Fable 5.1).
+Downloaded: 2026-11-16 (America/Chicago)
+Description: High lift catering truck: a three axle chassis with a glazed cab, a four leg scissor stack on a named pivot and an insulated box body on a named node, raised to door height with a front loading platform, roller door opening and safety rails. Original generic design with no operator identity or livery. The body is posed at full lift reaching toward open air. Dimensions 2.56 x 6.06 x 7.40 m (X x Y x Z). Origin at the footprint centre on the ground, the cab and platform toward +Z. Wheels, scissor and body are named nodes. Metres, +Y up, +Z front. Named pivot nodes: scissor at [0.000, 1.180, -0.600]; scissor-charcoal at [0.000, 1.180, -0.600]; body at [0.000, 3.580, -0.600]; body-shell at [0.000, 3.580, -0.600]; body-navy at [0.000, 3.580, -0.600]; body-steel at [0.000, 3.580, -0.600]; body-amber at [0.000, 3.580, -0.600]; wheel-front-right at [1.060, 0.460, 2.400]; wheel-front-right-steel at [1.060, 0.460, 2.400]; wheel-front-left at [-1.060, 0.460, 2.400]; wheel-front-left-steel at [-1.060, 0.460, 2.400]; wheel-rear-right at [1.060, 0.460, -1.700]; wheel-rear-right-steel at [1.060, 0.460, -1.700]; wheel-rear-left at [-1.060, 0.460, -1.700]; wheel-rear-left-steel at [-1.060, 0.460, -1.700]; wheel-tag-right at [1.060, 0.460, -2.800]; wheel-tag-right-steel at [1.060, 0.460, -2.800]; wheel-tag-left at [-1.060, 0.460, -2.800]; wheel-tag-left-steel at [-1.060, 0.460, -2.800]. Airside stylized palette of eight flat colours, no textures required. Rigid node-transform clips: open, close and wheel-roll. No skinning. No collision or navigation data.

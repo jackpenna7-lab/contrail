@@ -1,0 +1,14 @@
+This 3D model was downloaded for Heidi's private offline flight app Contrail.
+
+Metadata:
+Title: ULD Container (Airport Terminal and Ground Operations)
+Source page: https://3dassets.dev/assets/airport-terminal-and-ground-operations-uld-container-ecd460ec
+Download URL: https://cdn.3dassets.dev/assets/26061/v1/model.glb
+Author: 3D Assets (https://3dassets.dev/u/3dassets)
+License: CC0 1.0 Universal (no attribution required)
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Format: GLB (glTF 2.0 binary). Typically untextured stylized/flat-colour geometry; often uses KHR_mesh_quantization, not meshopt/KTX2.
+Triangle count: 188
+Notes: Stylized unit load device container. AI-generated (contributor-reported: Claude Fable 5.1).
+Downloaded: 2026-11-16 (America/Chicago)
+Description: Lower deck unit load device: an aluminium box with the contoured lower corner that lets it sit against a hold wall, a full-height fabric door with restraint straps on one face, corner posts, a base pallet and a capped roof. Original generic container with no operator identity, lettering or code plate of any real airline. Dimensions 1.50 x 1.57 x 1.54 m (X x Y x Z). Origin at the footprint centre on the ground, the door face toward +Z. Metres, +Y up, +Z front. Airside stylized palette of eight flat colours, no textures required. Static geometry; no rig, collision or navigation data.

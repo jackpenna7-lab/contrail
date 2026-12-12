@@ -1,0 +1,14 @@
+This 3D model was downloaded for Heidi's private offline flight app Contrail.
+
+Metadata:
+Title: Low Poly Pilot Standing (Low Poly Character Figures)
+Source page: https://3dassets.dev/assets/low-poly-character-figures-pilot-standing-50d0b7e7
+Download URL: https://cdn.3dassets.dev/assets/36384/v1/model.glb
+Author: 3D Assets (https://3dassets.dev/u/3dassets)
+License: CC0 1.0 Universal (no attribution required)
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Format: GLB (glTF 2.0 binary). Typically untextured stylized/flat-colour geometry; often uses KHR_mesh_quantization, not meshopt/KTX2.
+Triangle count: 1,270
+Notes: Low-poly stylized pilot standing. Only CC0 pilot figure found. AI-generated (contributor-reported: Claude Opus 5).
+Downloaded: 2026-11-16 (America/Chicago)
+Description: A flight suited pilot with a plain helmet, chest harness and leg pockets, standing with one hand raised. The suit colourway is invented and carries no squadron, service or maker marking. Overall 0.967 x 1.772 x 0.635 m (X x Y x Z), metre units, +Y up, facing +Z, resting on y=0 with the origin under the figure's own footprint. Static geometry in a baked pose: no rig, no skinning, no animation, no collision and no navigation data. The library pipeline carries rigid node transforms only, so a posed figure is modelled rather than rigged.

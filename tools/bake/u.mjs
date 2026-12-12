@@ -1,0 +1,3 @@
+import { NodeIO } from '@gltf-transform/core'; import { ALL_EXTENSIONS } from '@gltf-transform/extensions'; import { MeshoptDecoder } from 'meshoptimizer';
+await MeshoptDecoder.ready; const io = new NodeIO().registerExtensions(ALL_EXTENSIONS).registerDependencies({ 'meshopt.decoder': MeshoptDecoder });
+const d = await io.read(process.argv[2]); const p = d.getRoot().listMeshes()[0].listPrimitives()[0]; const a = p.getAttribute('POSITION').getArray(); const s = new Set(); for (let i = 0; i < a.length; i += 3) s.add(a[i] + ',' + a[i + 1] + ',' + a[i + 2]); console.log('verts', a.length / 3, 'unique', s.size, Object.keys(p.listSemantics()));

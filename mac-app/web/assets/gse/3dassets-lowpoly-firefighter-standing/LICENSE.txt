@@ -1,0 +1,14 @@
+This 3D model was downloaded for Heidi's private offline flight app Contrail.
+
+Metadata:
+Title: Low Poly Firefighter Standing (Low Poly Character Figures)
+Source page: https://3dassets.dev/assets/low-poly-character-figures-firefighter-standing-8ded7b6f
+Download URL: https://cdn.3dassets.dev/assets/36371/v1/model.glb
+Author: 3D Assets (https://3dassets.dev/u/3dassets)
+License: CC0 1.0 Universal (no attribution required)
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Format: GLB (glTF 2.0 binary). Typically untextured stylized/flat-colour geometry; often uses KHR_mesh_quantization, not meshopt/KTX2.
+Triangle count: 1,314
+Notes: Low-poly firefighter standing. AI-generated (contributor-reported: Claude Opus 5).
+Downloaded: 2026-11-16 (America/Chicago)
+Description: A firefighter standing with the feet apart in a long turnout coat, a brimmed helmet and a twin cylinder breathing set. The colourway and the helmet shape are invented, with no service marking, number or lettering. Overall 0.698 x 1.823 x 0.446 m (X x Y x Z), metre units, +Y up, facing +Z, resting on y=0 with the origin under the figure's own footprint. Static geometry in a baked pose: no rig, no skinning, no animation, no collision and no navigation data. The library pipeline carries rigid node transforms only, so a posed figure is modelled rather than rigged.

@@ -1,0 +1,903 @@
+{
+ "assets": {
+  "grass-c1bcf44d-1347-40cc-9bd6-b4399dc6d24b": {
+   "lods": [
+    {
+     "file": "grass-c1bcf44d-1347-40cc-9bd6-b4399dc6d24b/lod0.glb",
+     "kb": 155
+    },
+    {
+     "file": "grass-c1bcf44d-1347-40cc-9bd6-b4399dc6d24b/lod1.glb",
+     "kb": 60
+    },
+    {
+     "file": "grass-c1bcf44d-1347-40cc-9bd6-b4399dc6d24b/lod2.glb",
+     "kb": 24
+    }
+   ],
+   "srcTris": 14928,
+   "src": "grass.fbx",
+   "role": "biome-grass",
+   "name": "grass c1bcf44d 1347 40cc 9bd6 b4399dc6d24b",
+   "scatter": {
+    "mask": "grass",
+    "per100m2": 0.4,
+    "maxDist": 120
+   },
+   "url": "https://www.cgtrader.com/free-3d-models/exterior/landscape/grass-c1bcf44d-1347-40cc-9bd6-b4399dc6d24b"
+  },
+  "thiruvannamalai-hill-3d": {
+   "lods": [
+    {
+     "file": "thiruvannamalai-hill-3d/lod0.glb",
+     "kb": 51
+    },
+    {
+     "file": "thiruvannamalai-hill-3d/lod1.glb",
+     "kb": 32
+    },
+    {
+     "file": "thiruvannamalai-hill-3d/lod2.glb",
+     "kb": 15
+    }
+   ],
+   "srcTris": 8192,
+   "src": "thiruvannamalai.dae",
+   "role": "district",
+   "name": "Arunachala hill, Thiruvannamalai",
+   "note": "repaired: stray far-off cube dropped; Web-Mercator relief model anchored on the summit, drawn as a detail overlay sunk into the DEM",
+   "url": "https://www.cgtrader.com/free-3d-models/plant/other/thiruvannamalai-hill-3d",
+   "keep": "^EXPORT_GOOGLE_SAT_WM",
+   "lat": 12.2316,
+   "lon": 79.0566,
+   "hd": 0,
+   "r": 0,
+   "hole": true,
+   "tint": "#6f6b55",
+   "fit": {
+    "anchor": [
+     476.08,
+     -200.97
+    ],
+    "s": 0.9773,
+    "vs": 0.9,
+    "gy": 712.44,
+    "strip": "none"
+   },
+   "d15": "Blender 5.2 LTS re-bake: one joined mesh, KTX2 texture atlas (max 4096px), Blender collapse decimation LOD1 0.5/LOD2 0.2"
+  },
+  "grass-pack-729515b2-08cf-434b-a6cd-5e63580ba889": {
+   "clumps": {
+    "file": "grass-pack-729515b2-08cf-434b-a6cd-5e63580ba889/clumps.glb",
+    "species": [
+     {
+      "name": "grass_clump_03",
+      "h": 0.179,
+      "w": 0.455
+     },
+     {
+      "name": "clovers_01",
+      "h": 0.065,
+      "w": 0.405
+     },
+     {
+      "name": "daisies",
+      "h": 0.038,
+      "w": 0.258
+     },
+     {
+      "name": "dandelion_01",
+      "h": 0.24,
+      "w": 0.252
+     },
+     {
+      "name": "grass_wild_clump_dry_01",
+      "h": 0.611,
+      "w": 0.594
+     },
+     {
+      "name": "weed_02",
+      "h": 0.175,
+      "w": 0.276
+     },
+     {
+      "name": "grass_wild_clump_01",
+      "h": 0.453,
+      "w": 0.854
+     },
+     {
+      "name": "grass_02",
+      "h": 0.157,
+      "w": 0.623
+     }
+    ]
+   },
+   "role": "biome-grass",
+   "name": "grass pack 729515b2 08cf 434b a6cd 5e63580ba889",
+   "scatter": {
+    "mask": "grass",
+    "per100m2": 0.4,
+    "maxDist": 120
+   },
+   "url": "https://www.cgtrader.com/free-3d-models/plant/grass/grass-pack-729515b2-08cf-434b-a6cd-5e63580ba889"
+  },
+  "procedural-mountains-and-clouds": {
+   "lods": [
+    {
+     "file": "procedural-mountains-and-clouds/lod0.glb",
+     "kb": 5
+    },
+    {
+     "file": "procedural-mountains-and-clouds/lod1.glb",
+     "kb": 5
+    },
+    {
+     "file": "procedural-mountains-and-clouds/lod2.glb",
+     "kb": 5
+    }
+   ],
+   "srcTris": 236,
+   "src": "Procedural+Mountains+and+Clouds.blend",
+   "role": "mountain",
+   "name": "procedural mountains and clouds",
+   "note": "generic relief prop; never replaces real DEM terrain of named mountains",
+   "url": "https://www.cgtrader.com/free-3d-models/exterior/landscape/procedural-mountains-and-clouds"
+  },
+  "mountains-high-detailed": {
+   "lods": [
+    {
+     "file": "mountains-high-detailed/lod0.glb",
+     "kb": 2014
+    },
+    {
+     "file": "mountains-high-detailed/lod1.glb",
+     "kb": 645
+    },
+    {
+     "file": "mountains-high-detailed/lod2.glb",
+     "kb": 164
+    }
+   ],
+   "srcTris": 1560600,
+   "src": "mountains.blend",
+   "role": "mountain",
+   "name": "mountains high detailed",
+   "note": "generic relief prop; never replaces real DEM terrain of named mountains",
+   "url": "https://www.cgtrader.com/free-3d-models/exterior/landscape/mountains-high-detailed",
+   "d15": "Blender 5.2 LTS re-bake: one joined mesh, KTX2 texture atlas (max 4096px), Blender collapse decimation LOD1 0.3/LOD2 0.08"
+  },
+  "30-st-mary-axe-gherkin-london": {
+   "lods": [
+    {
+     "file": "30-st-mary-axe-gherkin-london/lod0.glb",
+     "kb": 23
+    },
+    {
+     "file": "30-st-mary-axe-gherkin-london/lod1.glb",
+     "kb": 14
+    },
+    {
+     "file": "30-st-mary-axe-gherkin-london/lod2.glb",
+     "kb": 8
+    }
+   ],
+   "srcTris": 2931,
+   "src": "London, 30 St Mary Axe (The Gherkin).fbx",
+   "role": "landmark",
+   "name": "30 St Mary Axe",
+   "lat": 51.51448,
+   "lon": -0.08027,
+   "h": 180,
+   "r": 32,
+   "hd": 0,
+   "proc": "gherkin",
+   "url": "https://www.cgtrader.com/free-3d-models/exterior/landmark/30-st-mary-axe-gherkin-london",
+   "d15": "Blender 5.2 LTS re-bake: one joined mesh, KTX2 texture atlas (max 2048px), Blender collapse decimation LOD1 0.5/LOD2 0.2"
+  },
+  "vatican-city-3d-model": {
+   "lods": [
+    {
+     "file": "vatican-city-3d-model/lod0.glb",
+     "kb": 4216
+    },
+    {
+     "file": "vatican-city-3d-model/lod1.glb",
+     "kb": 1358
+    },
+    {
+     "file": "vatican-city-3d-model/lod2.glb",
+     "kb": 422
+    }
+   ],
+   "srcTris": 173231,
+   "src": "Vatican+City.glb",
+   "role": "district",
+   "name": "Vatican City",
+   "lat": 41.901835,
+   "lon": 12.458498,
+   "r": 0,
+   "hd": 0,
+   "calibrate": false,
+   "proc": "stpeters",
+   "url": "https://www.cgtrader.com/free-3d-models/exterior/historic-exterior/vatican-city-3d-model",
+   "foot": [
+    575,
+    312
+   ],
+   "fit": {
+    "anchor": [
+     8.6,
+     46.1
+    ],
+    "s": 1,
+    "vs": 1,
+    "gy": 67.08
+   },
+   "note": "Google-3D-tiles photogrammetry; native metres, north-up; calibrated to OSM footprints (dome anchor 41.902154,12.453388)",
+   "d15": "Blender 5.2 LTS re-bake: one joined mesh, KTX2 texture atlas (max 4096px), Blender collapse decimation LOD1 0.3/LOD2 0.08"
+  },
+  "lower-manhattan-city-of-new-york": {
+   "lods": [
+    {
+     "file": "lower-manhattan-city-of-new-york/lod0.glb",
+     "kb": 743
+    },
+    {
+     "file": "lower-manhattan-city-of-new-york/lod1.glb",
+     "kb": 253
+    },
+    {
+     "file": "lower-manhattan-city-of-new-york/lod2.glb",
+     "kb": 63
+    }
+   ],
+   "srcTris": 237381,
+   "src": "nylowermanhattan.fbx",
+   "role": "district",
+   "name": "Lower Manhattan",
+   "lat": 40.71274,
+   "lon": -74.01338,
+   "r": 0,
+   "hd": 0,
+   "calibrate": true,
+   "url": "https://www.cgtrader.com/free-3d-models/architectural/architectural-street/lower-manhattan-city-of-new-york",
+   "posWeld": true,
+   "keep": "^(?!EXPORT_GOOGLE_SAT)",
+   "hole": true,
+   "fit": {
+    "anchor": [
+     -820.5,
+     -1.8
+    ],
+    "s": 0.7585,
+    "vs": 0.94,
+    "gy": -2.26
+   },
+   "note": "Web-Mercator model (EXPORT_GOOGLE_SAT_WM): horizontal scale cos(lat), anchored on One WTC peak, verified by OSM footprint overlay",
+   "d15": "Blender 5.2 LTS re-bake: one joined mesh, KTX2 texture atlas (max 4096px), Blender collapse decimation LOD1 0.3/LOD2 0.08"
+  },
+  "eiffel-tower-413ae06a-6753-47fb-ae88-9e602cbdbe08": {
+   "lods": [
+    {
+     "file": "eiffel-tower-413ae06a-6753-47fb-ae88-9e602cbdbe08/lod0.glb",
+     "kb": 768
+    },
+    {
+     "file": "eiffel-tower-413ae06a-6753-47fb-ae88-9e602cbdbe08/lod1.glb",
+     "kb": 269
+    },
+    {
+     "file": "eiffel-tower-413ae06a-6753-47fb-ae88-9e602cbdbe08/lod2.glb",
+     "kb": 57
+    }
+   ],
+   "srcTris": 2731728,
+   "src": "Eiffel Tower.fbx",
+   "role": "landmark",
+   "name": "Eiffel Tower",
+   "lat": 48.85826,
+   "lon": 2.2945,
+   "h": 330,
+   "r": 75,
+   "hd": 43,
+   "proc": "eiffel",
+   "url": "https://www.cgtrader.com/free-3d-models/architectural/engineering/eiffel-tower-413ae06a-6753-47fb-ae88-9e602cbdbe08",
+   "posWeld": true,
+   "tint": "#6e5b48",
+   "d15": "Blender 5.2 LTS re-bake: one joined mesh, KTX2 texture atlas (max 2048px), Blender collapse decimation LOD1 0.3/LOD2 0.08"
+  },
+  "burj-khalifa-model": {
+   "lods": [
+    {
+     "file": "burj-khalifa-model/lod0.glb",
+     "kb": 1957
+    },
+    {
+     "file": "burj-khalifa-model/lod1.glb",
+     "kb": 923
+    },
+    {
+     "file": "burj-khalifa-model/lod2.glb",
+     "kb": 389
+    }
+   ],
+   "srcTris": 661978,
+   "src": "BUrj+khalifa.blend",
+   "role": "landmark",
+   "name": "Burj Khalifa",
+   "lat": 25.1972,
+   "lon": 55.2744,
+   "h": 828,
+   "r": 80,
+   "hd": 0,
+   "proc": "burj",
+   "url": "https://www.cgtrader.com/free-3d-models/architectural/other/burj-khalifa-model",
+   "d15": "Blender 5.2 LTS re-bake: one joined mesh, KTX2 texture atlas (max 4096px), Blender collapse decimation LOD1 0.3/LOD2 0.08"
+  },
+  "london-d5870a46-0340-4f4f-ad0c-97e4d56a8efc": {
+   "geo": {
+    "lat": 51.49230385,
+    "lon": -0.099225
+   },
+   "lods": [
+    {
+     "file": "london-d5870a46-0340-4f4f-ad0c-97e4d56a8efc/lod0.glb",
+     "kb": 1244
+    },
+    {
+     "file": "london-d5870a46-0340-4f4f-ad0c-97e4d56a8efc/lod1.glb",
+     "kb": 493
+    },
+    {
+     "file": "london-d5870a46-0340-4f4f-ad0c-97e4d56a8efc/lod2.glb",
+     "kb": 72
+    }
+   ],
+   "srcTris": 1597761,
+   "src": "london/london.blend",
+   "role": "district",
+   "name": "London (model)",
+   "lat": 51.49230385,
+   "lon": -0.099225,
+   "r": 0,
+   "hd": 0,
+   "calibrate": false,
+   "url": "https://www.cgtrader.com/free-3d-models/exterior/cityscape/london-d5870a46-0340-4f4f-ad0c-97e4d56a8efc",
+   "posWeld": true,
+   "keep": "osm_buildings",
+   "hole": true,
+   "georef": "blosm",
+   "fit": {
+    "anchor": [
+     0,
+     0
+    ],
+    "s": 1,
+    "vs": 1,
+    "gy": 0
+   },
+   "d15": "Blender 5.2 LTS re-bake: one joined mesh, KTX2 texture atlas (max 4096px), Blender collapse decimation LOD1 0.3/LOD2 0.08"
+  },
+  "new-york-city-08ac2075-1a57-490b-97de-e87518b15162": {
+   "geo": {
+    "lat": 40.75883102,
+    "lon": -73.97777176
+   },
+   "lods": [
+    {
+     "file": "new-york-city-08ac2075-1a57-490b-97de-e87518b15162/lod0.glb",
+     "kb": 817
+    },
+    {
+     "file": "new-york-city-08ac2075-1a57-490b-97de-e87518b15162/lod1.glb",
+     "kb": 284
+    },
+    {
+     "file": "new-york-city-08ac2075-1a57-490b-97de-e87518b15162/lod2.glb",
+     "kb": 88
+    }
+   ],
+   "srcTris": 229807,
+   "src": "New+York.blend",
+   "role": "district",
+   "name": "New York City (model B)",
+   "lat": 40.75883102,
+   "lon": -73.97777176,
+   "r": 0,
+   "hd": 0,
+   "calibrate": false,
+   "url": "https://www.cgtrader.com/free-3d-models/exterior/cityscape/new-york-city-08ac2075-1a57-490b-97de-e87518b15162",
+   "posWeld": true,
+   "keep": "osm_buildings",
+   "hole": true,
+   "georef": "blosm",
+   "fit": {
+    "anchor": [
+     0,
+     0
+    ],
+    "s": 1,
+    "vs": 1,
+    "gy": 0
+   },
+   "d15": "Blender 5.2 LTS re-bake: one joined mesh, KTX2 texture atlas (max 4096px), Blender collapse decimation LOD1 0.3/LOD2 0.08"
+  },
+  "paris-3-building-pack": {
+   "lods": [
+    {
+     "file": "paris-3-building-pack/lod0.glb",
+     "kb": 7456
+    },
+    {
+     "file": "paris-3-building-pack/lod1.glb",
+     "kb": 1538
+    },
+    {
+     "file": "paris-3-building-pack/lod2.glb",
+     "kb": 303
+    }
+   ],
+   "srcTris": 97764,
+   "src": "ParisBuildingPack/ParisBuildingPack.blend",
+   "role": "district",
+   "name": "Paris building pack (3 Haussmann buildings)",
+   "url": "https://www.cgtrader.com/free-3d-models/architectural/decoration/paris-3-building-pack",
+   "size": 109,
+   "r": 0,
+   "foot": [
+    12.5,
+    56
+   ],
+   "inst": [
+    [
+     48.86449,
+     2.33073,
+     109.4
+    ],
+    [
+     48.87415,
+     2.33,
+     100
+    ],
+    [
+     48.8633,
+     2.35074,
+     8
+    ]
+   ],
+   "d15": "Blender 5.2 LTS re-bake: one joined mesh, KTX2 texture atlas (max 4096px), Blender collapse decimation LOD1 0.3/LOD2 0.08"
+  },
+  "concept-design-for-dubai-creek-harbour": {
+   "lods": [
+    {
+     "file": "concept-design-for-dubai-creek-harbour/lod0.glb",
+     "kb": 250
+    },
+    {
+     "file": "concept-design-for-dubai-creek-harbour/lod1.glb",
+     "kb": 142
+    },
+    {
+     "file": "concept-design-for-dubai-creek-harbour/lod2.glb",
+     "kb": 70
+    }
+   ],
+   "srcTris": 25904,
+   "src": "Dubai+Creek+Harbour+.blend",
+   "role": "district",
+   "name": "Dubai Creek Harbour (concept masterplan)",
+   "url": "https://www.cgtrader.com/free-3d-models/architectural/decoration/concept-design-for-dubai-creek-harbour",
+   "keep": "^(?!Plane$)",
+   "lat": 25.2045,
+   "lon": 55.3475,
+   "size": 1100,
+   "r": 0,
+   "hd": 0,
+   "foot": [
+    560,
+    560
+   ],
+   "note": "unbuilt concept masterplan shown at the real Creek Harbour site, scaled to ~1.1 km",
+   "d15": "Blender 5.2 LTS re-bake: one joined mesh, KTX2 texture atlas (max 4096px), Blender collapse decimation LOD1 0.5/LOD2 0.2"
+  },
+  "blender-3d-dubai-hotel-building-good-quality": {
+   "lods": [
+    {
+     "file": "blender-3d-dubai-hotel-building-good-quality/lod0.glb",
+     "kb": 1343
+    },
+    {
+     "file": "blender-3d-dubai-hotel-building-good-quality/lod1.glb",
+     "kb": 1238
+    },
+    {
+     "file": "blender-3d-dubai-hotel-building-good-quality/lod2.glb",
+     "kb": 284
+    }
+   ],
+   "srcTris": 57966,
+   "src": "Building final.blend",
+   "role": "district",
+   "name": "Dubai hotel (generic model)",
+   "url": "https://www.cgtrader.com/free-3d-models/exterior/cityscape/blender-3d-dubai-hotel-building-good-quality",
+   "keep": "^(?!Plane\\.012$)",
+   "lat": 25.20005,
+   "lon": 55.24095,
+   "hd": 0,
+   "r": 0,
+   "foot": [
+    12,
+    22
+   ],
+   "fit": {
+    "anchor": [
+     0.1,
+     -19
+    ],
+    "s": 1,
+    "vs": 1,
+    "gy": -3.4
+   },
+   "note": "generic hotel, not a real building; placed on Jumeirah Beach Road (Jumeirah 1)",
+   "d15": "Blender 5.2 LTS re-bake: one joined mesh, KTX2 texture atlas (max 4096px), Blender collapse decimation LOD1 0.5/LOD2 0.2"
+  },
+  "sanfransisco-alley": {
+   "lods": [
+    {
+     "file": "sanfransisco-alley/lod0.glb",
+     "kb": 456
+    },
+    {
+     "file": "sanfransisco-alley/lod1.glb",
+     "kb": 157
+    },
+    {
+     "file": "sanfransisco-alley/lod2.glb",
+     "kb": 51
+    }
+   ],
+   "srcTris": 485007,
+   "src": "FBX/low_detail_california_house_ANKA3DCITY.fbx",
+   "role": "district",
+   "name": "San Francisco alley building (Maiden Lane)",
+   "url": "https://www.cgtrader.com/free-3d-models/architectural/architectural-street/sanfransisco-alley",
+   "posWeld": true,
+   "lat": 37.78825,
+   "lon": -122.4056,
+   "hd": 0,
+   "r": 0,
+   "size": 49.9,
+   "foot": [
+    27,
+    15
+   ],
+   "note": "low-detail California building row placed on Maiden Lane, SF",
+   "d15": "Blender 5.2 LTS re-bake: one joined mesh, KTX2 texture atlas (max 4096px), Blender collapse decimation LOD1 0.3/LOD2 0.08"
+  },
+  "louvre-museum-pyramid-paris-free-low-poly-3d-model": {
+   "lods": [
+    {
+     "file": "louvre-museum-pyramid-paris-free-low-poly-3d-model/lod0.glb",
+     "kb": 33
+    },
+    {
+     "file": "louvre-museum-pyramid-paris-free-low-poly-3d-model/lod1.glb",
+     "kb": 23
+    },
+    {
+     "file": "louvre-museum-pyramid-paris-free-low-poly-3d-model/lod2.glb",
+     "kb": 11
+    }
+   ],
+   "srcTris": 2027,
+   "src": "Louvre+Museum.fbx",
+   "role": "landmark",
+   "name": "Louvre Pyramid",
+   "lat": 48.861,
+   "lon": 2.3359,
+   "r": 24,
+   "hd": -28,
+   "proc": "pyramid",
+   "url": "https://www.cgtrader.com/free-3d-models/exterior/exterior-public/louvre-museum-pyramid-paris-free-low-poly-3d-model",
+   "keep": "^(Plane\\.003|Cylinder\\.002)$",
+   "size": 35.4,
+   "note": "slab and label removed; pyramid only",
+   "d15": "Blender 5.2 LTS re-bake: one joined mesh, KTX2 texture atlas (max 2048px), Blender collapse decimation LOD1 0.5/LOD2 0.2"
+  },
+  "herons-quays-canary-wharf-london": {
+   "lods": [
+    {
+     "file": "herons-quays-canary-wharf-london/lod0.glb",
+     "kb": 98
+    },
+    {
+     "file": "herons-quays-canary-wharf-london/lod1.glb",
+     "kb": 80
+    },
+    {
+     "file": "herons-quays-canary-wharf-london/lod2.glb",
+     "kb": 48
+    }
+   ],
+   "srcTris": 11512,
+   "src": "Herons Quay (Updated).fbx",
+   "role": "district",
+   "name": "Heron Quays, Canary Wharf",
+   "lat": 51.50277,
+   "lon": -0.01946,
+   "r": 0,
+   "hd": 0,
+   "url": "https://www.cgtrader.com/free-3d-models/exterior/cityscape/herons-quays-canary-wharf-london",
+   "foot": [
+    236,
+    95
+   ],
+   "fit": {
+    "anchor": [
+     0,
+     0
+    ],
+    "s": 1,
+    "vs": 1,
+    "gy": 0
+   },
+   "note": "native metres; position from OSM footprint correlation (~150 m confidence)",
+   "d15": "Blender 5.2 LTS re-bake: one joined mesh, KTX2 texture atlas (max 4096px), Blender collapse decimation LOD1 0.5/LOD2 0.2"
+  },
+  "skyline-miami-day-and-night-textures": {
+   "lods": [
+    {
+     "file": "skyline-miami-day-and-night-textures/lod0.glb",
+     "kb": 22
+    },
+    {
+     "file": "skyline-miami-day-and-night-textures/lod1.glb",
+     "kb": 14
+    },
+    {
+     "file": "skyline-miami-day-and-night-textures/lod2.glb",
+     "kb": 13
+    }
+   ],
+   "srcTris": 1582,
+   "src": "gr0model.obj",
+   "role": "district",
+   "name": "Miami skyline",
+   "lat": 25.7743,
+   "lon": -80.1895,
+   "r": 0,
+   "hd": 0,
+   "url": "https://www.cgtrader.com/free-3d-models/exterior/cityscape/skyline-miami-day-and-night-textures",
+   "foot": [
+    292,
+    186
+   ],
+   "fit": {
+    "anchor": [
+     -279.4,
+     -11.75
+    ],
+    "s": 1,
+    "vs": 1,
+    "gy": 0
+   },
+   "tint": "#c9d3da",
+   "merge": true,
+   "note": "generic skyline blocks placed over downtown Miami; OSM buildings under it suppressed"
+  },
+  "cloud-3d-vdb-and-model-guide": {
+   "lods": [
+    {
+     "file": "cloud-3d-vdb-and-model-guide/lod0.glb",
+     "kb": 350
+    },
+    {
+     "file": "cloud-3d-vdb-and-model-guide/lod1.glb",
+     "kb": 84
+    },
+    {
+     "file": "cloud-3d-vdb-and-model-guide/lod2.glb",
+     "kb": 23
+    }
+   ],
+   "srcTris": 103433,
+   "src": "cloud.obj",
+   "role": "cloud",
+   "name": "cloud 3d vdb and model guide",
+   "url": "https://www.cgtrader.com/free-3d-models/various/various-models/cloud-3d-vdb-and-model-guide",
+   "posWeld": true,
+   "cloud": "cloud-3d-vdb-and-model-guide/cloud.glb"
+  },
+  "clouds-3d-model-blender": {
+   "lods": [
+    {
+     "file": "clouds-3d-model-blender/lod0.glb",
+     "kb": 1523
+    },
+    {
+     "file": "clouds-3d-model-blender/lod1.glb",
+     "kb": 398
+    },
+    {
+     "file": "clouds-3d-model-blender/lod2.glb",
+     "kb": 98
+    }
+   ],
+   "srcTris": 540672,
+   "src": "Potato's+Cloud+Pack.blend",
+   "role": "cloud",
+   "name": "clouds 3d model blender",
+   "url": "https://www.cgtrader.com/free-3d-models/aircraft/jet/clouds-3d-model-blender",
+   "cloud": "clouds-3d-model-blender/cloud.glb"
+  },
+  "procedural-cloud": {
+   "lods": [
+    {
+     "file": "procedural-cloud/lod0.glb",
+     "kb": 2
+    },
+    {
+     "file": "procedural-cloud/lod1.glb",
+     "kb": 2
+    },
+    {
+     "file": "procedural-cloud/lod2.glb",
+     "kb": 2
+    }
+   ],
+   "srcTris": 12,
+   "src": "Format3.fbx",
+   "role": "cloud",
+   "name": "procedural cloud",
+   "url": "https://www.cgtrader.com/free-3d-models/various/various-models/procedural-cloud"
+  },
+  "sanfrancisco-city-skyline": {
+   "lods": [
+    {
+     "file": "sanfrancisco-city-skyline/lod0.glb",
+     "kb": 811
+    },
+    {
+     "file": "sanfrancisco-city-skyline/lod1.glb",
+     "kb": 326
+    },
+    {
+     "file": "sanfrancisco-city-skyline/lod2.glb",
+     "kb": 120
+    }
+   ],
+   "srcTris": 466959,
+   "src": "SanFrancisco_City.fbx",
+   "role": "district",
+   "name": "San Francisco skyline",
+   "lat": 37.78972,
+   "lon": -122.39667,
+   "r": 0,
+   "hd": 90,
+   "url": "https://www.cgtrader.com/free-3d-models/exterior/skyscraper/sanfrancisco-city-skyline",
+   "posWeld": true,
+   "hole": true,
+   "fit": {
+    "anchor": [
+     -2.3806,
+     -2.6509
+    ],
+    "s": 659,
+    "vs": 450,
+    "gy": 0.0063,
+    "strip": "terrain"
+   },
+   "note": "rotated 90 deg; scale from Salesforce/Transamerica/555 California peaks; baked terrain stripped at load",
+   "d15": "Blender 5.2 LTS re-bake: one joined mesh, KTX2 texture atlas (max 4096px), Blender collapse decimation LOD1 0.3/LOD2 0.08"
+  },
+  "new-york-city-ee0c2159-4985-40db-85b8-68da59167d0f": {
+   "lods": [
+    {
+     "file": "new-york-city-ee0c2159-4985-40db-85b8-68da59167d0f/lod0.glb",
+     "kb": 783
+    },
+    {
+     "file": "new-york-city-ee0c2159-4985-40db-85b8-68da59167d0f/lod1.glb",
+     "kb": 593
+    },
+    {
+     "file": "new-york-city-ee0c2159-4985-40db-85b8-68da59167d0f/lod2.glb",
+     "kb": 221
+    }
+   ],
+   "srcTris": 336580,
+   "src": "ny_clean_up2.obj",
+   "role": "district",
+   "name": "Lower Manhattan detail (model A)",
+   "lat": 40.705501,
+   "lon": -74.008207,
+   "r": 0,
+   "hd": 90,
+   "url": "https://www.cgtrader.com/free-3d-models/architectural/architectural-street/new-york-city-ee0c2159-4985-40db-85b8-68da59167d0f",
+   "posWeld": true,
+   "foot": [
+    637,
+    942
+   ],
+   "fit": {
+    "anchor": [
+     0.13483,
+     -0.04046
+    ],
+    "s": 158,
+    "vs": 158,
+    "gy": -1.1838,
+    "strip": "terrain",
+    "mode": "near"
+   },
+   "note": "FiDi detail model; calibrated by FFT footprint correlation (theta -90, 158 m/unit); shown only near the ground where live OSM is loaded, Lower Manhattan skyline takes over beyond",
+   "d15": "Blender 5.2 LTS re-bake: one joined mesh, KTX2 texture atlas (max 4096px), Blender collapse decimation LOD1 0.3/LOD2 0.08"
+  },
+  "untitled-plane-14m": {
+   "name": "Rocky ground patch (14 m)",
+   "role": "ground-patch",
+   "src": "untitled-plane-14m.fbx",
+   "lods": [
+    {
+     "file": "untitled-plane-14m/lod0.glb",
+     "kb": 452,
+     "size": [
+      14.56,
+      0.95,
+      14.53
+     ]
+    },
+    {
+     "file": "untitled-plane-14m/lod1.glb",
+     "kb": 127,
+     "size": [
+      14.56,
+      0.95,
+      14.53
+     ]
+    },
+    {
+     "file": "untitled-plane-14m/lod2.glb",
+     "kb": 35,
+     "size": [
+      14.56,
+      0.95,
+      14.53
+     ]
+    }
+   ],
+   "srcTris": 66779,
+   "note": "FBX2glTF + gltf-transform; displaced 14.5 m earth patch, scattered sparsely in open ground (hybrid world)",
+   "scatter": {
+    "mask": "grass",
+    "perHa": 0.5,
+    "maxDist": 650,
+    "sink": 0.55
+   }
+  },
+  "boeing-787-dreamliner-cockpit": {
+   "role": "cockpit-variant",
+   "name": "Boeing 787 Dreamliner cockpit",
+   "lods": [
+    {
+     "file": "cockpit-787/cockpit.glb",
+     "kb": 688
+    }
+   ],
+   "src": "Boeing+787+dreamliner+cockpit.blend",
+   "note": "Blender 5.2: SketchUp import cleaned (1,827 objects joined per material), 5 live display panes; optional variant, the 757 stays the default"
+  },
+  "cloud-alpha-maskesd": {
+   "role": "cloud-card",
+   "name": "Cloud (alpha masked) cards",
+   "lods": [
+    {
+     "file": "cloud-card/clouds.ktx2",
+     "kb": 612
+    }
+   ],
+   "src": "cloud+plane.blend",
+   "note": "Cycles renders of the blend volume from 4 sides, 2x2 KTX2 atlas (the card plane texture cloud.PNG was not in the download)"
+  }
+ }
+}

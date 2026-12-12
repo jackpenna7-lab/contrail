@@ -1,0 +1,15 @@
+This 3D model was downloaded for Heidi's private offline flight app Contrail.
+
+Metadata:
+Title: Aircraft Fuel Truck
+Source page: https://tevy.dev/models/fuel-truck
+Download URL: https://tevy.dev/models/fuel-truck/v1/lod0.glb
+Author: tevy (https://tevy.dev)
+License: CC0 1.0 Universal (public domain, no attribution required)
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Format: GLB (glTF 2.0 binary). LODs 0-2 included. Uses EXT_meshopt_compression and KHR_texture_basisu (KTX2); three.js needs MeshoptDecoder and KTX2Loader.
+Triangle count: LOD0 68,698
+Notes: Aircraft refuelling truck. Units: metres, +Y up, +Z forward. Moving parts: lift_platform, hose_reel, door_L, door_R, lift_ram_L_barrel, lift_ram_L_rod, lift_ram_R_barrel, lift_ram_R_rod, wheel_FL, wheel_FR, wheel_ML, wheel_MR, wheel_RL, wheel_RR.
+Downloaded: 2026-11-16 (America/Chicago)
+Category: vehicles
+Description: Generic three-axle aircraft refuelling truck, about 9 m long, 2.6 m wide and 3.7 m tall with the platform down. A white elliptical tank on a grey chassis with piping, a rear equipment bay with a hose reel and a lift platform for over-wing fuelling, lightly weathered from apron use.

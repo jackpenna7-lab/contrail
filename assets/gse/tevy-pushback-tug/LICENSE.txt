@@ -1,0 +1,15 @@
+This 3D model was downloaded for Heidi's private offline flight app Contrail.
+
+Metadata:
+Title: Aircraft Pushback Tug
+Source page: https://tevy.dev/models/pushback-tug
+Download URL: https://tevy.dev/models/pushback-tug/v1/lod0.glb
+Author: tevy (https://tevy.dev)
+License: CC0 1.0 Universal (public domain, no attribution required)
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Format: GLB (glTF 2.0 binary). LODs 0-2 included. Uses EXT_meshopt_compression and KHR_texture_basisu (KTX2); three.js needs MeshoptDecoder and KTX2Loader.
+Triangle count: LOD0 34,194
+Notes: Aircraft pushback tug with tow bar. Units: metres, +Y up, +Z forward. Moving parts: tow_bar, door_cab, wheel_FL, wheel_FR, wheel_RL, wheel_RR.
+Downloaded: 2026-11-16 (America/Chicago)
+Category: vehicles
+Description: Generic conventional aircraft pushback tug, about 6 m long, 2.9 m wide and 2.9 m tall to the raised cab roof. A low, heavy yellow body on four big tyres with a glazed cab, rubber bumpers and a tow bar for airliners, scuffed and dusty from daily apron work.

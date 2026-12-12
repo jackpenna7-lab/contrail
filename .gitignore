@@ -1,0 +1,8 @@
+# Cesium ion credential; keep local only
+cesium-token.txt
+
+# Local build/runtime artifacts
+.DS_Store
+node_modules/
+mac-app/build/
+*.log

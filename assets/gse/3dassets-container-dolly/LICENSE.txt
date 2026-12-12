@@ -1,0 +1,14 @@
+This 3D model was downloaded for Heidi's private offline flight app Contrail.
+
+Metadata:
+Title: Container Dolly (Airport Terminal and Ground Operations)
+Source page: https://3dassets.dev/assets/airport-terminal-and-ground-operations-container-dolly-603faf7d
+Download URL: https://cdn.3dassets.dev/assets/26060/v1/model.glb
+Author: 3D Assets (https://3dassets.dev/u/3dassets)
+License: CC0 1.0 Universal (no attribution required)
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Format: GLB (glTF 2.0 binary). Typically untextured stylized/flat-colour geometry; often uses KHR_mesh_quantization, not meshopt/KTX2.
+Triangle count: 1,112
+Notes: Stylized ULD/container dolly for ramp baggage/cargo. AI-generated (contributor-reported: Claude Fable 5.1).
+Downloaded: 2026-11-16 (America/Chicago)
+Description: Flat container dolly: a roller deck with seven free rollers and lift-up side stops, corner guides, a steered front turntable on road wheels and a named drawbar, sized to carry one unit load device. Dimensions 3.10 x 1.00 x 3.43 m (X x Y x Z). Origin at the deck centre on the ground, the drawbar toward +Z. Wheels and drawbar are named nodes. Metres, +Y up, +Z front. Named pivot nodes: wheel-rear-right at [1.240, 0.300, -1.416]; wheel-rear-right-steel at [1.240, 0.300, -1.416]; wheel-rear-left at [-1.240, 0.300, -1.416]; wheel-rear-left-steel at [-1.240, 0.300, -1.416]; wheel-front-right at [1.240, 0.300, 0.584]; wheel-front-right-steel at [1.240, 0.300, 0.584]; wheel-front-left at [-1.240, 0.300, 0.584]; wheel-front-left-steel at [-1.240, 0.300, 0.584]; drawbar at [0.000, 0.320, 0.584]; drawbar-charcoal at [0.000, 0.320, 0.584]. Airside stylized palette of eight flat colours, no textures required. Rigid node-transform clips: wheel-roll and tilt. No skinning. No collision or navigation data.

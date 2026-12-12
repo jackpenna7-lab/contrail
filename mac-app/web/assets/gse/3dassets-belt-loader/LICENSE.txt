@@ -1,0 +1,14 @@
+This 3D model was downloaded for Heidi's private offline flight app Contrail.
+
+Metadata:
+Title: Belt Loader (Airport Terminal and Ground Operations)
+Source page: https://3dassets.dev/assets/airport-terminal-and-ground-operations-belt-loader-7a07005e
+Download URL: https://cdn.3dassets.dev/assets/26064/v1/model.glb
+Author: 3D Assets (https://3dassets.dev/u/3dassets)
+License: CC0 1.0 Universal (no attribution required)
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Format: GLB (glTF 2.0 binary). Typically untextured stylized/flat-colour geometry; often uses KHR_mesh_quantization, not meshopt/KTX2.
+Triangle count: 1,648
+Notes: Stylized apron belt loader (boom lowered). AI-generated (contributor-reported: Claude Fable 5.1).
+Downloaded: 2026-11-16 (America/Chicago)
+Description: Self-propelled baggage belt loader: a low chassis with an amber engine deck, an open operator station with a seat, named steering wheel and a four post canopy, and a cleated conveyor boom with side guards and walkway rails on a named lift pivot. Original generic design with no operator identity or livery. The boom is posed at its low working angle and reaches toward open air. Dimensions 2.18 x 3.22 x 8.38 m (X x Y x Z). Origin at the footprint centre on the ground, the boom reaching toward +Z. Wheels, boom and steering wheel are named nodes. Metres, +Y up, +Z front. Named pivot nodes: steering-wheel at [0.000, 1.840, -3.008]; boom at [0.000, 1.050, -0.938]; boom-steel at [0.000, 1.050, -0.938]; boom-amber at [0.000, 1.050, -0.938]; boom-shell at [0.000, 1.050, -0.938]; wheel-rear-right at [0.920, 0.400, -3.488]; wheel-rear-right-steel at [0.920, 0.400, -3.488]; wheel-rear-left at [-0.920, 0.400, -3.488]; wheel-rear-left-steel at [-0.920, 0.400, -3.488]; wheel-front-right at [0.920, 0.400, -0.688]; wheel-front-right-steel at [0.920, 0.400, -0.688]; wheel-front-left at [-0.920, 0.400, -0.688]; wheel-front-left-steel at [-0.920, 0.400, -0.688]. Airside stylized palette of eight flat colours, no textures required. Rigid node-transform clips: steer, tilt and wheel-roll. No skinning. No collision or navigation data.

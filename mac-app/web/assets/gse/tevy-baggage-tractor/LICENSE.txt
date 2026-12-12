@@ -1,0 +1,15 @@
+This 3D model was downloaded for Heidi's private offline flight app Contrail.
+
+Metadata:
+Title: Baggage Tractor and Carts
+Source page: https://tevy.dev/models/baggage-tractor
+Download URL: https://tevy.dev/models/baggage-tractor/v1/lod0.glb
+Author: tevy (https://tevy.dev)
+License: CC0 1.0 Universal (public domain, no attribution required)
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Format: GLB (glTF 2.0 binary). LODs 0-2 included. Uses EXT_meshopt_compression and KHR_texture_basisu (KTX2); three.js needs MeshoptDecoder and KTX2Loader.
+Triangle count: LOD0 66,584
+Notes: Airport baggage tractor with three baggage carts. Units: metres, +Y up, +Z forward. Moving parts: wheel_FL, wheel_FR, wheel_RL, wheel_RR, cart_1, drawbar_1, cart_1_wheel_FL, cart_1_wheel_FR, cart_1_wheel_RL, cart_1_wheel_RR, cart_2, drawbar_2, cart_2_wheel_FL, cart_2_wheel_FR, cart_2_wheel_RL, cart_2_wheel_RR, cart_3, drawbar_3, cart_3_wheel_FL, cart_3_wheel_FR, cart_3_wheel_RL, cart_3_wheel_RR.
+Downloaded: 2026-11-16 (America/Chicago)
+Category: vehicles
+Description: Generic airport baggage train, about 13 m long: a small open orange tractor towing three covered baggage carts, each 2.5 m long and 1.5 m wide. The carts have blue canvas side curtains, one side drawn back to show a few cases, and steering drawbars, scuffed from ramp work.

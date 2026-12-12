@@ -1,0 +1,14 @@
+This 3D model was downloaded for Heidi's private offline flight app Contrail.
+
+Metadata:
+Title: Ground Crew Marshaller (Aircraft Fleet and Airfield)
+Source page: https://3dassets.dev/assets/aircraft-fleet-and-airfield-ground-crew-marshaller-07489e09
+Download URL: https://cdn.3dassets.dev/assets/32840/v1/model.glb
+Author: 3D Assets (https://3dassets.dev/u/3dassets)
+License: CC0 1.0 Universal (no attribution required)
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Format: GLB (glTF 2.0 binary). Typically untextured stylized/flat-colour geometry; often uses KHR_mesh_quantization, not meshopt/KTX2.
+Triangle count: 892
+Notes: Stylized marshaller in hi-vis tabard and ear defenders, arms raised with a lit wand in each hand. Static unrigged pose. AI-generated (contributor-reported: claude-opus-5).
+Downloaded: 2026-11-16 (America/Chicago)
+Description: A ground crew marshaller in a high visibility tabard and ear defenders, arms raised with a lit wand in each hand. One fixed pose in rigid geometry: there is no skinning anywhere in this pack. Dimensions 1.08 x 2.30 x 0.53 m (X x Y x Z). Origin at the footprint centre, resting on y = 0; metres, +Y up, nose toward +Z, wing span and wheel axles along X. Static geometry: no rig or animation. Sixteen material palette of airframe white, deep blue, warm red, airfield yellow, bare aluminium, steel grey, charcoal, near black tarmac, light grey concrete, olive and tinted glazing, plus five emissive lighting materials for navigation, strobe, taxiway, threshold and interior lights. Flat colours, no texture maps. Original generic design with no manufacturer, type designation, livery, registration or operator marking. Free 3D model for Unity, Godot, Unreal, three.js and Blender. No collision or navigation data.

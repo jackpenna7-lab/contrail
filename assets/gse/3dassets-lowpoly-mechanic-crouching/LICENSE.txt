@@ -1,0 +1,14 @@
+This 3D model was downloaded for Heidi's private offline flight app Contrail.
+
+Metadata:
+Title: Low Poly Mechanic Crouching (Low Poly Character Figures)
+Source page: https://3dassets.dev/assets/low-poly-character-figures-mechanic-crouching-8e48b12b
+Download URL: https://cdn.3dassets.dev/assets/36361/v1/model.glb
+Author: 3D Assets (https://3dassets.dev/u/3dassets)
+License: CC0 1.0 Universal (no attribution required)
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Format: GLB (glTF 2.0 binary). Typically untextured stylized/flat-colour geometry; often uses KHR_mesh_quantization, not meshopt/KTX2.
+Triangle count: 1,265
+Notes: Low-poly crouching mechanic. Stand-in for ramp mechanic / baggage handler pose. AI-generated (contributor-reported: Claude Opus 5).
+Downloaded: 2026-11-16 (America/Chicago)
+Description: A mechanic crouched low over one knee with the hands forward and the head down, the pose you take at a wheel arch or a low machine panel. Overalls with a plain high visibility band. Overall 0.528 x 1.116 x 0.939 m (X x Y x Z), metre units, +Y up, facing +Z, resting on y=0 with the origin under the figure's own footprint. Static geometry in a baked pose: no rig, no skinning, no animation, no collision and no navigation data. The library pipeline carries rigid node transforms only, so a posed figure is modelled rather than rigged.
