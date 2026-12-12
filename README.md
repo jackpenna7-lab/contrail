@@ -20,6 +20,8 @@ python3 serve.py
 
 Then open <http://localhost:8787>. The server relays selected flight-data APIs that browsers block from direct cross-origin requests.
 
+After changing the web source, run `npm run build` to refresh the GitHub Pages site and the macOS app's bundled web runtime. The 3D engine and its artwork load only when 3D is opened.
+
 ## Cesium ion setup
 
 Google Photorealistic 3D Tiles need your own Cesium ion access token. Keep the token private. The app reads it from `CESIUM_ION_TOKEN`, `~/Contrail-src/cesium-token.txt`, or `~/Library/Application Support/Contrail/cesium-token.txt`. The `cesium-token.txt` file is ignored by Git.

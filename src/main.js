@@ -604,17 +604,40 @@ function renderFlight(o) {
 }
 // transparent cut-out render of the actual 3D model + livery (lazy: loads the 3D engine in the background)
 const heroCache = new Map();
+const buildId = '__CONTRAIL_BUILD_ID__';
+let runtime3DLoad;
+const runtimeScripts = new Map();
+function load3DScript(src) {
+  if (runtimeScripts.has(src)) return runtimeScripts.get(src);
+  const pending = new Promise((resolve, reject) => {
+    const script = document.createElement('script');
+    script.src = src;
+    script.onload = resolve;
+    script.onerror = () => { script.remove(); reject(new Error(`Could not load ${src}`)); };
+    document.head.appendChild(script);
+  }).catch((e) => { runtimeScripts.delete(src); throw e; });
+  runtimeScripts.set(src, pending);
+  return pending;
+}
+function load3D() {
+  if (window.C3D) return window.start3D();
+  if (!runtime3DLoad) runtime3DLoad = (async () => {
+    await load3DScript(`runtime3d-data.js?v=${buildId}`);
+    await load3DScript(`view3d.js?v=${buildId}`);
+    return window.start3D();
+  })().catch((e) => { runtime3DLoad = null; throw e; });
+  return runtime3DLoad;
+}
 async function heroPreview(o, lv, tok) {
   const key = (o.t || 'gen') + '|' + (lv.code || lv.n || 'gen') + (lv.generic ? '|' + (o.r || '') : '');
   const put = (url) => { const el = $('#f-heroimg'); if (!el || tok !== panelToken) return; el.innerHTML = `<img alt="" src="${url}" class="cut">`; requestAnimationFrame(() => el.classList.add('in')); };
   if (heroCache.has(key)) return put(heroCache.get(key));
   const canGL = (() => { try { return !!document.createElement('canvas').getContext('webgl2'); } catch (e) { return false; } })();
-  if (!canGL) return;
+  if (!canGL || !window.C3D) return;
   await new Promise((r) => (window.requestIdleCallback ? requestIdleCallback(r, { timeout: 900 }) : setTimeout(r, 300)));
   if (tok !== panelToken) return;
   try {
-    if (!window.C3D) await start3D();
-    const url = await window.C3D.preview(o, lv);
+    const url = await window.start3D().then(() => window.C3D.preview(o, lv));
     if (url) { heroCache.set(key, url); put(url); }
   } catch (e) { console.warn('preview', e); }
 }
@@ -709,9 +732,9 @@ function acarsCard(m, i = 0, compact = false) {
 }
 // faded plane render behind each card: real type from the live feed or adsbdb, livery from the flight's airline
 const artQ = []; let artBusy = false;
-function queueArt(root) { root.querySelectorAll('.acard[data-art]').forEach((c, i) => { if (i < 24 && !c.dataset.artq) { c.dataset.artq = 1; artQ.push(c); } }); pumpArt(); }
+function queueArt(root) { if (!window.C3D) return; root.querySelectorAll('.acard[data-art]').forEach((c, i) => { if (i < 24 && !c.dataset.artq) { c.dataset.artq = 1; artQ.push(c); } }); pumpArt(); }
 async function pumpArt() {
-  if (artBusy) return; artBusy = true;
+  if (artBusy || !window.C3D) return; artBusy = true;
   try {
     while (artQ.length) {
       const c = artQ.shift(); if (!c.isConnected) continue;
@@ -722,7 +745,7 @@ async function pumpArt() {
       if (!o.t) continue;
       const lv = liveryFor(o); const key = (o.t || 'gen') + '|' + (lv.code || lv.n || 'gen') + (lv.generic ? '|' + (o.r || '') : '');
       let url = heroCache.get(key);
-      if (!url) { try { if (!window.C3D) await start3D(); url = await window.C3D.preview(o, lv); if (url) heroCache.set(key, url); } catch (e) { url = null; } }
+      if (!url) { try { await window.start3D(); url = await window.C3D.preview(o, lv); if (url) heroCache.set(key, url); } catch (e) { url = null; } }
       if (url && c.isConnected) { const a = c.querySelector('.aart'); a.innerHTML = `<img alt="" src="${url}">`; requestAnimationFrame(() => a.classList.add('in')); }
     }
   } finally { artBusy = false; }
@@ -940,7 +963,7 @@ async function enter3D(opts = {}) {
   if (!canGL) { toast('3D needs WebGL, which isn’t available here — staying in 2D.'); return; }
   document.body.classList.add('mode3d'); $$('#dim button').forEach((b) => b.classList.toggle('on', b.dataset.d === '3'));
   try {
-    if (!window.C3D) { $('#load3dtext').textContent = 'Loading 3D engine…'; $('#load3d').style.opacity = 1; await start3D(); }
+    if (!window.C3D) { $('#load3dtext').textContent = 'Loading 3D engine…'; $('#load3d').style.opacity = 1; await load3D(); }
     await window.C3D.open({ target: opts.airport ? null : selected, airport: opts.airport, ctx: CTX });
   } catch (e) {
     console.error(e); exit3D(); toast('3D failed to start (' + e.message + '). Staying in 2D.', 4200);

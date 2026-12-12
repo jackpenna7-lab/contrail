@@ -1,7 +1,19 @@
 import fs from 'node:fs';
-const r = (p) => fs.readFileSync(p, 'utf8');
-const ocean = r('web-ocean/ocean.min.html');
-const oceanJs = 'const WEB_OCEAN_HTML = ' + JSON.stringify(ocean).replace(/<\/script/gi, '<\\/script').replace(/<!--/g, '<\\!--') + ';';
+import { createHash } from 'node:crypto';
+
+const read = (path) => fs.readFileSync(path, 'utf8');
+const ocean = read('src/ocean.html');
+const oceanJs = 'const WEB_OCEAN_HTML = ' + JSON.stringify(ocean)
+  .replace(/<\/script/gi, '<\\/script')
+  .replace(/<!--/g, '<\\!--') + ';';
+
+const appData = `${read('src/data.js')}\n${read('src/acars.js')}`;
+const runtimeData = `${read('src/geoid.js')}\n${read('src/logos.js')}\n${read('src/gltf1.js')}\n${oceanJs}`;
+const appCss = read('src/app.css');
+const appJsSource = read('src/main.js');
+const runtime3d = read('src/view3d.js');
+const buildId = createHash('sha256').update([appCss, appData, appJsSource, runtimeData, runtime3d].join('\0')).digest('hex').slice(0, 12);
+const appJs = appJsSource.replaceAll('__CONTRAIL_BUILD_ID__', buildId);
 const html = `<!doctype html>
 <html lang="en">
 <head>
@@ -14,33 +26,27 @@ const html = `<!doctype html>
 <title>Contrail</title>
 <link rel="preconnect" href="https://tiles.openfreemap.org"><link rel="preconnect" href="https://cdn.jsdelivr.net">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.6.0/dist/maplibre-gl.css">
-<script crossorigin="anonymous" src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
-<style>
-${r('src/app.css')}
-</style>
+<link rel="stylesheet" href="app.css?v=${buildId}">
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script defer crossorigin="anonymous" src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
+<script defer src="app-data.js?v=${buildId}"></script>
+<script defer src="main.js?v=${buildId}"></script>
 </head>
 <body>
-${r('src/body.html')}
+${read('src/body.html')}
 <!-- Contrail: personal flight tracker. Data: adsb.lol/adsb.fi (ODbL), adsbdb, hexdb, airframes.io. Map: OpenFreeMap/OpenMapTiles/OSM. Imagery: Esri. Models: amvlab (CC BY 4.0), Flightradar24/FlightGear (GPL-2.0). Ocean: web-ocean (MIT, (c) 2026 Maksymilian Dendura). -->
-<script>
-${r('src/geoid.js')}
-${r('src/logos.js')}
-${r('src/data.js')}
-${r('src/acars.js')}
-${r('src/gltf1.js')}
-${oceanJs}
-</script>
-<script>
-${r('src/view3d.js')}
-</script>
-<script>
-${r('src/main.js')}
-</script>
 </body>
 </html>
 `;
-fs.mkdirSync('/workspace/flight-tracker', { recursive: true });
-fs.writeFileSync('/workspace/flight-tracker/index.html', html);
-console.log('index.html', (html.length / 1024).toFixed(0), 'KB');
+
+for (const out of ['docs', 'mac-app/web']) {
+  fs.mkdirSync(out, { recursive: true });
+  fs.writeFileSync(`${out}/index.html`, html);
+  fs.writeFileSync(`${out}/app.css`, appCss);
+  fs.writeFileSync(`${out}/app-data.js`, appData);
+  fs.writeFileSync(`${out}/main.js`, appJs);
+  fs.writeFileSync(`${out}/runtime3d-data.js`, runtimeData);
+  fs.writeFileSync(`${out}/view3d.js`, runtime3d);
+  console.log(`${out}/index.html`, (Buffer.byteLength(html) / 1024).toFixed(0), 'KB');
+}
