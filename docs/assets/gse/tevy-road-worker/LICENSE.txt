@@ -1,0 +1,15 @@
+This 3D model was downloaded for Heidi's private offline flight app Contrail.
+
+Metadata:
+Title: Road Worker
+Source page: https://tevy.dev/models/road-worker
+Download URL: https://tevy.dev/models/road-worker/v1/lod0.glb
+Author: tevy (https://tevy.dev)
+License: CC0 1.0 Universal (public domain, no attribution required)
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Format: GLB (glTF 2.0 binary). LODs 0-2 included. Uses EXT_meshopt_compression and KHR_texture_basisu (KTX2); three.js needs MeshoptDecoder and KTX2Loader.
+Triangle count: LOD0 27,999
+Notes: Rigged hi-vis road worker (usable as airport hi-vis ground crew / baggage handler stand-in). Animations: idle, walk, wave, look_around. Units: metres, +Y up, +Z forward. Moving parts: none.
+Downloaded: 2026-11-16 (America/Chicago)
+Category: people
+Description: Road worker in a hi-vis vest with reflective bands over a t-shirt, cargo work trousers with reflective shin bands, safety boots and a hard hat. Rigged with a 56-bone humanoid skeleton and four looping animations (idle, walk, wave, look_around). Origin on the ground between the feet, facing +Z.

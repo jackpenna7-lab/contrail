@@ -1,0 +1,14 @@
+This 3D model was downloaded for Heidi's private offline flight app Contrail.
+
+Metadata:
+Title: Line Worker With Torque Tool (Car Factory Production Line)
+Source page: https://3dassets.dev/assets/car-factory-production-line-line-worker-with-torque-to-4150bc18
+Download URL: https://cdn.3dassets.dev/assets/27861/v1/model.glb
+Author: 3D Assets (https://3dassets.dev/u/3dassets)
+License: CC0 1.0 Universal (no attribution required)
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Format: GLB (glTF 2.0 binary). Typically untextured stylized/flat-colour geometry; often uses KHR_mesh_quantization, not meshopt/KTX2.
+Triangle count: 2,052
+Notes: Stylized factory line worker with a torque tool. Stand-in for ramp technician. AI-generated (contributor-reported: Claude Fable 5.1).
+Downloaded: 2026-11-16 (America/Chicago)
+Description: Free 3D model of a factory line worker in a hi vis vest and hard hat holding a torque tool, a posed industrial character for a car factory game asset kit. Dimensions 0.75 by 1.93 by 0.80 m (X by Y by Z). Metre units, +Y up, +Z front, origin on the footprint at ground level. A 1.78 m worker in dark trousers, a blue overall top, a yellow hi vis vest and a yellow hard hat, both hands forward on an orange nut runner at chest height. Static posed figure, no rig or skeleton: the limbs are fixed geometry in one pose and there is no skinning, no bones and no animation in the file. The face is blank and there is no branding on the clothing. Car plant palette: light grey epoxy floor, safety yellow, white plant steel, charcoal, safety orange, equipment blue, two gloss body colours, matt primer, skin, glass and emissive amber. Standard PBR materials with embedded procedural maps. Static geometry; no rig, animation, collision or navigation data.

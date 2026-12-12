@@ -1,0 +1,14 @@
+This 3D model was downloaded for Heidi's private offline flight app Contrail.
+
+Metadata:
+Title: Ground Power Unit Cart (Aircraft Fleet and Airfield)
+Source page: https://3dassets.dev/assets/aircraft-fleet-and-airfield-ground-power-cart-69186e50
+Download URL: https://cdn.3dassets.dev/assets/32839/v1/model.glb
+Author: 3D Assets (https://3dassets.dev/u/3dassets)
+License: CC0 1.0 Universal (no attribution required)
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Format: GLB (glTF 2.0 binary). Typically untextured stylized/flat-colour geometry; often uses KHR_mesh_quantization, not meshopt/KTX2.
+Triangle count: 3,928
+Notes: Stylized ground power unit cart (higher triangle count than the towable GPU). AI-generated (contributor-reported: claude-opus-5).
+Downloaded: 2026-11-16 (America/Chicago)
+Description: A towable ground power unit: a yellow cabinet on four wheels with louvred vents, a lit control panel, an output cable coiled on its hook and a tow handle. Every wheel rolls on its own node. Dimensions 1.48 x 1.34 x 2.38 m (X x Y x Z). Origin at the footprint centre, resting on y = 0; metres, +Y up, nose toward +Z, wing span and wheel axles along X. Named pivots: wheel-rf at (0.36, 0.2, 0.26); wheel-lf at (-0.68, 0.2, 0.26); wheel-lb at (-0.68, 0.2, -0.94); wheel-rb at (0.36, 0.2, -0.94). Rigid node-transform clips wheel-roll drive named nodes on their own pivots. No skinning and no skeleton, so the retraction linkage, rotor flapping and lead-lag, propeller pitch change, the swashplate and wing flex are all deliberately static. Sixteen material palette of airframe white, deep blue, warm red, airfield yellow, bare aluminium, steel grey, charcoal, near black tarmac, light grey concrete, olive and tinted glazing, plus five emissive lighting materials for navigation, strobe, taxiway, threshold and interior lights. Flat colours, no texture maps. Original generic design with no manufacturer, type designation, livery, registration or operator marking. Free 3D model for Unity, Godot, Unreal, three.js and Blender. No collision or navigation data.

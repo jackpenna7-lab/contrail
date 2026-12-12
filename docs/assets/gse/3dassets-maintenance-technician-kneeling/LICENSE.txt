@@ -1,0 +1,14 @@
+This 3D model was downloaded for Heidi's private offline flight app Contrail.
+
+Metadata:
+Title: Maintenance Technician Kneeling (Car Factory Production Line)
+Source page: https://3dassets.dev/assets/car-factory-production-line-maintenance-technician-kne-25bdcdac
+Download URL: https://cdn.3dassets.dev/assets/27865/v1/model.glb
+Author: 3D Assets (https://3dassets.dev/u/3dassets)
+License: CC0 1.0 Universal (no attribution required)
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Format: GLB (glTF 2.0 binary). Typically untextured stylized/flat-colour geometry; often uses KHR_mesh_quantization, not meshopt/KTX2.
+Triangle count: 2,052
+Notes: Stylized kneeling maintenance technician from a factory pack. Stand-in for aircraft mechanic. AI-generated (contributor-reported: Claude Fable 5.1).
+Downloaded: 2026-11-16 (America/Chicago)
+Description: Free 3D model of a kneeling maintenance technician in a hi vis vest reaching in with a tool, a posed industrial character for a car factory game asset kit. Dimensions 0.81 by 1.73 by 1.10 m (X by Y by Z). Metre units, +Y up, +Z front, origin on the footprint at ground level. A worker posed on one knee, 1.42 m tall in this pose, one arm reaching forward into a machine and the other resting on an orange tool box lid at the hip. Static posed figure, no rig or skeleton: the limbs are fixed geometry in one pose and there is no skinning, no bones and no animation in the file. The face is blank. Car plant palette: light grey epoxy floor, safety yellow, white plant steel, charcoal, safety orange, equipment blue, two gloss body colours, matt primer, skin, glass and emissive amber. Standard PBR materials with embedded procedural maps. Static geometry; no rig, animation, collision or navigation data.

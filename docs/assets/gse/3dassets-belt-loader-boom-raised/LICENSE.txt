@@ -1,0 +1,14 @@
+This 3D model was downloaded for Heidi's private offline flight app Contrail.
+
+Metadata:
+Title: Belt Loader Boom Raised (Airport Terminal and Ground Operations)
+Source page: https://3dassets.dev/assets/airport-terminal-and-ground-operations-belt-loader-boo-8d3a7e12
+Download URL: https://cdn.3dassets.dev/assets/26065/v1/model.glb
+Author: 3D Assets (https://3dassets.dev/u/3dassets)
+License: CC0 1.0 Universal (no attribution required)
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Format: GLB (glTF 2.0 binary). Typically untextured stylized/flat-colour geometry; often uses KHR_mesh_quantization, not meshopt/KTX2.
+Triangle count: 1,648
+Notes: Stylized apron belt loader with boom raised. AI-generated (contributor-reported: Claude Fable 5.1).
+Downloaded: 2026-11-16 (America/Chicago)
+Description: The same belt loader posed with the conveyor boom lifted to its high hold position, for a stand where the loader is working an upper deck door. Dimensions 2.18 x 4.82 x 7.56 m (X x Y x Z). Origin at the footprint centre on the ground, the boom reaching toward +Z. Wheels, boom and steering wheel are named nodes. Metres, +Y up, +Z front. Named pivot nodes: steering-wheel at [0.000, 1.840, -2.602]; boom at [0.000, 1.050, -0.532]; boom-steel at [0.000, 1.050, -0.532]; boom-amber at [0.000, 1.050, -0.532]; boom-shell at [0.000, 1.050, -0.532]; wheel-rear-right at [0.920, 0.400, -3.082]; wheel-rear-right-steel at [0.920, 0.400, -3.082]; wheel-rear-left at [-0.920, 0.400, -3.082]; wheel-rear-left-steel at [-0.920, 0.400, -3.082]; wheel-front-right at [0.920, 0.400, -0.282]; wheel-front-right-steel at [0.920, 0.400, -0.282]; wheel-front-left at [-0.920, 0.400, -0.282]; wheel-front-left-steel at [-0.920, 0.400, -0.282]. Airside stylized palette of eight flat colours, no textures required. Rigid node-transform clips: steer and wheel-roll. No skinning. No collision or navigation data. Functional variant of belt-loader.

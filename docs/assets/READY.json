@@ -1,0 +1,976 @@
+{
+ "generated": "2026-11-16T07:05:48.231Z",
+ "tool": "gltf-transform 4 + meshoptimizer (no Blender)",
+ "assets": {
+  "grass-c1bcf44d-1347-40cc-9bd6-b4399dc6d24b": {
+   "role": "biome-grass",
+   "lods": [
+    {
+     "file": "grass-c1bcf44d-1347-40cc-9bd6-b4399dc6d24b/lod0.glb",
+     "tris": 14928,
+     "prims": 2,
+     "mats": 2,
+     "nodes": 1,
+     "kb": 155,
+     "meshopt": true
+    },
+    {
+     "file": "grass-c1bcf44d-1347-40cc-9bd6-b4399dc6d24b/lod1.glb",
+     "tris": 3732,
+     "prims": 2,
+     "mats": 2,
+     "nodes": 1,
+     "kb": 60,
+     "meshopt": true
+    },
+    {
+     "file": "grass-c1bcf44d-1347-40cc-9bd6-b4399dc6d24b/lod2.glb",
+     "tris": 895,
+     "prims": 2,
+     "mats": 2,
+     "nodes": 1,
+     "kb": 24,
+     "meshopt": true
+    }
+   ],
+   "instanceReady": true,
+   "status": "ready"
+  },
+  "thiruvannamalai-hill-3d": {
+   "role": "district",
+   "lods": [
+    {
+     "file": "thiruvannamalai-hill-3d/lod0.glb",
+     "tris": 8192,
+     "prims": 1,
+     "mats": 1,
+     "nodes": 1,
+     "kb": 45,
+     "meshopt": true
+    },
+    {
+     "file": "thiruvannamalai-hill-3d/lod1.glb",
+     "tris": 2047,
+     "prims": 1,
+     "mats": 1,
+     "nodes": 1,
+     "kb": 15,
+     "meshopt": true
+    },
+    {
+     "file": "thiruvannamalai-hill-3d/lod2.glb",
+     "tris": 491,
+     "prims": 1,
+     "mats": 1,
+     "nodes": 1,
+     "kb": 6,
+     "meshopt": true
+    }
+   ],
+   "instanceReady": true,
+   "status": "ready"
+  },
+  "grass-pack-729515b2-08cf-434b-a6cd-5e63580ba889": {
+   "role": "biome-grass",
+   "lods": [
+    {
+     "file": "grass-pack-729515b2-08cf-434b-a6cd-5e63580ba889/clumps.glb",
+     "tris": 31904,
+     "prims": 13,
+     "mats": 8,
+     "nodes": 11,
+     "kb": 867,
+     "meshopt": true
+    }
+   ],
+   "instanceReady": true,
+   "status": "ready"
+  },
+  "procedural-mountains-and-clouds": {
+   "role": "mountain",
+   "lods": [
+    {
+     "file": "procedural-mountains-and-clouds/lod0.glb",
+     "tris": 236,
+     "prims": 2,
+     "mats": 2,
+     "nodes": 2,
+     "kb": 5,
+     "meshopt": true
+    },
+    {
+     "file": "procedural-mountains-and-clouds/lod1.glb",
+     "tris": 140,
+     "prims": 2,
+     "mats": 2,
+     "nodes": 2,
+     "kb": 5,
+     "meshopt": true
+    },
+    {
+     "file": "procedural-mountains-and-clouds/lod2.glb",
+     "tris": 116,
+     "prims": 2,
+     "mats": 2,
+     "nodes": 2,
+     "kb": 5,
+     "meshopt": true
+    }
+   ],
+   "instanceReady": true,
+   "status": "ready",
+   "src": [
+    "Procedural+Mountains+and+Clouds.blend"
+   ],
+   "note": "converted from .blend in an earlier round"
+  },
+  "mountains-high-detailed": {
+   "role": "mountain",
+   "lods": [
+    {
+     "file": "mountains-high-detailed/lod0.glb",
+     "tris": 249999,
+     "prims": 1,
+     "mats": 1,
+     "nodes": 1,
+     "kb": 2703,
+     "meshopt": true
+    },
+    {
+     "file": "mountains-high-detailed/lod1.glb",
+     "tris": 62500,
+     "prims": 1,
+     "mats": 1,
+     "nodes": 1,
+     "kb": 704,
+     "meshopt": true
+    },
+    {
+     "file": "mountains-high-detailed/lod2.glb",
+     "tris": 15000,
+     "prims": 1,
+     "mats": 1,
+     "nodes": 1,
+     "kb": 174,
+     "meshopt": true
+    }
+   ],
+   "instanceReady": true,
+   "status": "ready",
+   "src": [
+    "mountains.blend"
+   ],
+   "note": "converted from .blend in an earlier round"
+  },
+  "30-st-mary-axe-gherkin-london": {
+   "role": "landmark",
+   "lods": [
+    {
+     "file": "30-st-mary-axe-gherkin-london/lod0.glb",
+     "tris": 2931,
+     "prims": 10,
+     "mats": 10,
+     "nodes": 2,
+     "kb": 45,
+     "meshopt": true
+    },
+    {
+     "file": "30-st-mary-axe-gherkin-london/lod1.glb",
+     "tris": 1315,
+     "prims": 10,
+     "mats": 10,
+     "nodes": 2,
+     "kb": 34,
+     "meshopt": true
+    },
+    {
+     "file": "30-st-mary-axe-gherkin-london/lod2.glb",
+     "tris": 906,
+     "prims": 10,
+     "mats": 10,
+     "nodes": 2,
+     "kb": 32,
+     "meshopt": true
+    }
+   ],
+   "instanceReady": true,
+   "status": "ready"
+  },
+  "vatican-city-3d-model": {
+   "role": "district",
+   "lods": [
+    {
+     "file": "vatican-city-3d-model/lod0.glb",
+     "tris": 173231,
+     "prims": 88,
+     "mats": 88,
+     "nodes": 1,
+     "kb": 6173,
+     "meshopt": true
+    },
+    {
+     "file": "vatican-city-3d-model/lod1.glb",
+     "tris": 162998,
+     "prims": 88,
+     "mats": 88,
+     "nodes": 1,
+     "kb": 5981,
+     "meshopt": true
+    },
+    {
+     "file": "vatican-city-3d-model/lod2.glb",
+     "tris": 162168,
+     "prims": 88,
+     "mats": 88,
+     "nodes": 1,
+     "kb": 5962,
+     "meshopt": true
+    }
+   ],
+   "instanceReady": true,
+   "status": "ready"
+  },
+  "lower-manhattan-city-of-new-york": {
+   "role": "district",
+   "lods": [
+    {
+     "file": "lower-manhattan-city-of-new-york/lod0.glb",
+     "tris": 237381,
+     "prims": 1,
+     "mats": 0,
+     "nodes": 1,
+     "kb": 751,
+     "meshopt": true
+    },
+    {
+     "file": "lower-manhattan-city-of-new-york/lod1.glb",
+     "tris": 59158,
+     "prims": 1,
+     "mats": 0,
+     "nodes": 1,
+     "kb": 216,
+     "meshopt": true
+    },
+    {
+     "file": "lower-manhattan-city-of-new-york/lod2.glb",
+     "tris": 14161,
+     "prims": 1,
+     "mats": 0,
+     "nodes": 1,
+     "kb": 65,
+     "meshopt": true
+    }
+   ],
+   "instanceReady": true,
+   "status": "ready"
+  },
+  "eiffel-tower-413ae06a-6753-47fb-ae88-9e602cbdbe08": {
+   "role": "landmark",
+   "lods": [
+    {
+     "file": "eiffel-tower-413ae06a-6753-47fb-ae88-9e602cbdbe08/lod0.glb",
+     "tris": 248409,
+     "prims": 1,
+     "mats": 0,
+     "nodes": 1,
+     "kb": 850,
+     "meshopt": true
+    },
+    {
+     "file": "eiffel-tower-413ae06a-6753-47fb-ae88-9e602cbdbe08/lod1.glb",
+     "tris": 62215,
+     "prims": 1,
+     "mats": 0,
+     "nodes": 1,
+     "kb": 231,
+     "meshopt": true
+    },
+    {
+     "file": "eiffel-tower-413ae06a-6753-47fb-ae88-9e602cbdbe08/lod2.glb",
+     "tris": 14959,
+     "prims": 1,
+     "mats": 0,
+     "nodes": 1,
+     "kb": 58,
+     "meshopt": true
+    }
+   ],
+   "instanceReady": true,
+   "status": "ready"
+  },
+  "burj-khalifa-model": {
+   "role": "landmark",
+   "lods": [
+    {
+     "file": "burj-khalifa-model/lod0.glb",
+     "tris": 249948,
+     "prims": 1,
+     "mats": 0,
+     "nodes": 1,
+     "kb": 1868,
+     "meshopt": true
+    },
+    {
+     "file": "burj-khalifa-model/lod1.glb",
+     "tris": 62500,
+     "prims": 1,
+     "mats": 0,
+     "nodes": 1,
+     "kb": 461,
+     "meshopt": true
+    },
+    {
+     "file": "burj-khalifa-model/lod2.glb",
+     "tris": 36866,
+     "prims": 1,
+     "mats": 0,
+     "nodes": 1,
+     "kb": 245,
+     "meshopt": true
+    }
+   ],
+   "instanceReady": true,
+   "status": "ready",
+   "src": [
+    "BUrj+khalifa.blend"
+   ],
+   "note": "converted from .blend in an earlier round"
+  },
+  "london-d5870a46-0340-4f4f-ad0c-97e4d56a8efc": {
+   "role": "district",
+   "lods": [
+    {
+     "file": "london-d5870a46-0340-4f4f-ad0c-97e4d56a8efc/lod0.glb",
+     "tris": 252347,
+     "prims": 276,
+     "mats": 276,
+     "nodes": 1,
+     "kb": 1493,
+     "meshopt": true
+    },
+    {
+     "file": "london-d5870a46-0340-4f4f-ad0c-97e4d56a8efc/lod1.glb",
+     "tris": 133985,
+     "prims": 269,
+     "mats": 269,
+     "nodes": 1,
+     "kb": 840,
+     "meshopt": true
+    },
+    {
+     "file": "london-d5870a46-0340-4f4f-ad0c-97e4d56a8efc/lod2.glb",
+     "tris": 117541,
+     "prims": 261,
+     "mats": 261,
+     "nodes": 1,
+     "kb": 719,
+     "meshopt": true
+    }
+   ],
+   "instanceReady": true,
+   "status": "ready"
+  },
+  "new-york-city-08ac2075-1a57-490b-97de-e87518b15162": {
+   "role": "district",
+   "lods": [
+    {
+     "file": "new-york-city-08ac2075-1a57-490b-97de-e87518b15162/lod0.glb",
+     "tris": 229807,
+     "prims": 1,
+     "mats": 0,
+     "nodes": 1,
+     "kb": 818,
+     "meshopt": true
+    },
+    {
+     "file": "new-york-city-08ac2075-1a57-490b-97de-e87518b15162/lod1.glb",
+     "tris": 57401,
+     "prims": 1,
+     "mats": 0,
+     "nodes": 1,
+     "kb": 245,
+     "meshopt": true
+    },
+    {
+     "file": "new-york-city-08ac2075-1a57-490b-97de-e87518b15162/lod2.glb",
+     "tris": 13760,
+     "prims": 1,
+     "mats": 0,
+     "nodes": 1,
+     "kb": 66,
+     "meshopt": true
+    }
+   ],
+   "instanceReady": true,
+   "status": "ready",
+   "src": [
+    "New+York.blend"
+   ],
+   "note": "converted from .blend in an earlier round"
+  },
+  "paris-3-building-pack": {
+   "role": "district",
+   "lods": [
+    {
+     "file": "paris-3-building-pack/lod0.glb",
+     "tris": 97764,
+     "prims": 12,
+     "mats": 12,
+     "nodes": 3,
+     "kb": 7538,
+     "meshopt": true
+    },
+    {
+     "file": "paris-3-building-pack/lod1.glb",
+     "tris": 78506,
+     "prims": 12,
+     "mats": 12,
+     "nodes": 3,
+     "kb": 5160,
+     "meshopt": true
+    },
+    {
+     "file": "paris-3-building-pack/lod2.glb",
+     "tris": 78509,
+     "prims": 12,
+     "mats": 12,
+     "nodes": 3,
+     "kb": 3302,
+     "meshopt": true
+    }
+   ],
+   "instanceReady": true,
+   "status": "ready"
+  },
+  "concept-design-for-dubai-creek-harbour": {
+   "role": "district",
+   "lods": [
+    {
+     "file": "concept-design-for-dubai-creek-harbour/lod0.glb",
+     "tris": 25904,
+     "prims": 10,
+     "mats": 9,
+     "nodes": 9,
+     "kb": 308,
+     "meshopt": true
+    },
+    {
+     "file": "concept-design-for-dubai-creek-harbour/lod1.glb",
+     "tris": 22203,
+     "prims": 10,
+     "mats": 9,
+     "nodes": 9,
+     "kb": 290,
+     "meshopt": true
+    },
+    {
+     "file": "concept-design-for-dubai-creek-harbour/lod2.glb",
+     "tris": 22189,
+     "prims": 10,
+     "mats": 9,
+     "nodes": 9,
+     "kb": 290,
+     "meshopt": true
+    }
+   ],
+   "instanceReady": true,
+   "status": "ready",
+   "src": [
+    "Dubai+Creek+Harbour+.blend"
+   ],
+   "note": "converted from .blend in an earlier round"
+  },
+  "blender-3d-dubai-hotel-building-good-quality": {
+   "role": "district",
+   "lods": [
+    {
+     "file": "blender-3d-dubai-hotel-building-good-quality/lod0.glb",
+     "tris": 57966,
+     "prims": 5,
+     "mats": 5,
+     "nodes": 3,
+     "kb": 1327,
+     "meshopt": true
+    },
+    {
+     "file": "blender-3d-dubai-hotel-building-good-quality/lod1.glb",
+     "tris": 49723,
+     "prims": 5,
+     "mats": 5,
+     "nodes": 3,
+     "kb": 617,
+     "meshopt": true
+    },
+    {
+     "file": "blender-3d-dubai-hotel-building-good-quality/lod2.glb",
+     "tris": 48304,
+     "prims": 5,
+     "mats": 5,
+     "nodes": 3,
+     "kb": 498,
+     "meshopt": true
+    }
+   ],
+   "instanceReady": true,
+   "status": "ready"
+  },
+  "sanfransisco-alley": {
+   "role": "district",
+   "lods": [
+    {
+     "file": "sanfransisco-alley/lod0.glb",
+     "tris": 250025,
+     "prims": 20,
+     "mats": 19,
+     "nodes": 20,
+     "kb": 646,
+     "meshopt": true
+    },
+    {
+     "file": "sanfransisco-alley/lod1.glb",
+     "tris": 62613,
+     "prims": 19,
+     "mats": 18,
+     "nodes": 19,
+     "kb": 217,
+     "meshopt": true
+    },
+    {
+     "file": "sanfransisco-alley/lod2.glb",
+     "tris": 15123,
+     "prims": 17,
+     "mats": 17,
+     "nodes": 17,
+     "kb": 74,
+     "meshopt": true
+    }
+   ],
+   "instanceReady": true,
+   "status": "ready"
+  },
+  "louvre-museum-pyramid-paris-free-low-poly-3d-model": {
+   "role": "landmark",
+   "lods": [
+    {
+     "file": "louvre-museum-pyramid-paris-free-low-poly-3d-model/lod0.glb",
+     "tris": 2027,
+     "prims": 2,
+     "mats": 2,
+     "nodes": 2,
+     "kb": 46,
+     "meshopt": true
+    },
+    {
+     "file": "louvre-museum-pyramid-paris-free-low-poly-3d-model/lod1.glb",
+     "tris": 2002,
+     "prims": 2,
+     "mats": 2,
+     "nodes": 2,
+     "kb": 46,
+     "meshopt": true
+    },
+    {
+     "file": "louvre-museum-pyramid-paris-free-low-poly-3d-model/lod2.glb",
+     "tris": 2002,
+     "prims": 2,
+     "mats": 2,
+     "nodes": 2,
+     "kb": 46,
+     "meshopt": true
+    }
+   ],
+   "instanceReady": true,
+   "status": "ready"
+  },
+  "herons-quays-canary-wharf-london": {
+   "role": "district",
+   "lods": [
+    {
+     "file": "herons-quays-canary-wharf-london/lod0.glb",
+     "tris": 11512,
+     "prims": 19,
+     "mats": 19,
+     "nodes": 2,
+     "kb": 129,
+     "meshopt": true
+    },
+    {
+     "file": "herons-quays-canary-wharf-london/lod1.glb",
+     "tris": 10796,
+     "prims": 18,
+     "mats": 18,
+     "nodes": 2,
+     "kb": 123,
+     "meshopt": true
+    },
+    {
+     "file": "herons-quays-canary-wharf-london/lod2.glb",
+     "tris": 10696,
+     "prims": 16,
+     "mats": 16,
+     "nodes": 2,
+     "kb": 120,
+     "meshopt": true
+    }
+   ],
+   "instanceReady": true,
+   "status": "ready"
+  },
+  "skyline-miami-day-and-night-textures": {
+   "role": "district",
+   "lods": [
+    {
+     "file": "skyline-miami-day-and-night-textures/lod0.glb",
+     "tris": 1582,
+     "prims": 1,
+     "mats": 0,
+     "nodes": 1,
+     "kb": 22,
+     "meshopt": true
+    },
+    {
+     "file": "skyline-miami-day-and-night-textures/lod1.glb",
+     "tris": 634,
+     "prims": 1,
+     "mats": 0,
+     "nodes": 1,
+     "kb": 14,
+     "meshopt": true
+    },
+    {
+     "file": "skyline-miami-day-and-night-textures/lod2.glb",
+     "tris": 550,
+     "prims": 1,
+     "mats": 0,
+     "nodes": 1,
+     "kb": 13,
+     "meshopt": true
+    }
+   ],
+   "instanceReady": true,
+   "status": "ready"
+  },
+  "cloud-3d-vdb-and-model-guide": {
+   "role": "cloud",
+   "lods": [
+    {
+     "file": "cloud-3d-vdb-and-model-guide/lod0.glb",
+     "tris": 103433,
+     "prims": 1,
+     "mats": 0,
+     "nodes": 1,
+     "kb": 350,
+     "meshopt": true
+    },
+    {
+     "file": "cloud-3d-vdb-and-model-guide/lod1.glb",
+     "tris": 24799,
+     "prims": 1,
+     "mats": 0,
+     "nodes": 1,
+     "kb": 84,
+     "meshopt": true
+    },
+    {
+     "file": "cloud-3d-vdb-and-model-guide/lod2.glb",
+     "tris": 6142,
+     "prims": 1,
+     "mats": 0,
+     "nodes": 1,
+     "kb": 23,
+     "meshopt": true
+    }
+   ],
+   "instanceReady": true,
+   "status": "ready"
+  },
+  "clouds-3d-model-blender": {
+   "role": "cloud",
+   "lods": [
+    {
+     "file": "clouds-3d-model-blender/lod0.glb",
+     "tris": 250000,
+     "prims": 1,
+     "mats": 1,
+     "nodes": 1,
+     "kb": 1523,
+     "meshopt": true
+    },
+    {
+     "file": "clouds-3d-model-blender/lod1.glb",
+     "tris": 62500,
+     "prims": 1,
+     "mats": 1,
+     "nodes": 1,
+     "kb": 398,
+     "meshopt": true
+    },
+    {
+     "file": "clouds-3d-model-blender/lod2.glb",
+     "tris": 15000,
+     "prims": 1,
+     "mats": 1,
+     "nodes": 1,
+     "kb": 98,
+     "meshopt": true
+    }
+   ],
+   "instanceReady": true,
+   "status": "ready",
+   "src": [
+    "Potato's+Cloud+Pack.blend"
+   ],
+   "note": "converted from .blend in an earlier round"
+  },
+  "procedural-cloud": {
+   "role": "cloud",
+   "lods": [
+    {
+     "file": "procedural-cloud/lod0.glb",
+     "tris": 12,
+     "prims": 1,
+     "mats": 1,
+     "nodes": 1,
+     "kb": 2,
+     "meshopt": true
+    },
+    {
+     "file": "procedural-cloud/lod1.glb",
+     "tris": 12,
+     "prims": 1,
+     "mats": 1,
+     "nodes": 1,
+     "kb": 2,
+     "meshopt": true
+    },
+    {
+     "file": "procedural-cloud/lod2.glb",
+     "tris": 12,
+     "prims": 1,
+     "mats": 1,
+     "nodes": 1,
+     "kb": 2,
+     "meshopt": true
+    }
+   ],
+   "instanceReady": true,
+   "status": "ready"
+  },
+  "sanfrancisco-city-skyline": {
+   "role": "district",
+   "lods": [
+    {
+     "file": "sanfrancisco-city-skyline/lod0.glb",
+     "tris": 249003,
+     "prims": 1,
+     "mats": 1,
+     "nodes": 1,
+     "kb": 836,
+     "meshopt": true
+    },
+    {
+     "file": "sanfrancisco-city-skyline/lod1.glb",
+     "tris": 119680,
+     "prims": 1,
+     "mats": 1,
+     "nodes": 1,
+     "kb": 370,
+     "meshopt": true
+    },
+    {
+     "file": "sanfrancisco-city-skyline/lod2.glb",
+     "tris": 119749,
+     "prims": 1,
+     "mats": 1,
+     "nodes": 1,
+     "kb": 371,
+     "meshopt": true
+    }
+   ],
+   "instanceReady": true,
+   "status": "ready"
+  },
+  "new-york-city-ee0c2159-4985-40db-85b8-68da59167d0f": {
+   "role": "district",
+   "lods": [
+    {
+     "file": "new-york-city-ee0c2159-4985-40db-85b8-68da59167d0f/lod0.glb",
+     "tris": 248096,
+     "prims": 1,
+     "mats": 1,
+     "nodes": 1,
+     "kb": 792,
+     "meshopt": true
+    },
+    {
+     "file": "new-york-city-ee0c2159-4985-40db-85b8-68da59167d0f/lod1.glb",
+     "tris": 118579,
+     "prims": 1,
+     "mats": 1,
+     "nodes": 1,
+     "kb": 345,
+     "meshopt": true
+    },
+    {
+     "file": "new-york-city-ee0c2159-4985-40db-85b8-68da59167d0f/lod2.glb",
+     "tris": 118579,
+     "prims": 1,
+     "mats": 1,
+     "nodes": 1,
+     "kb": 344,
+     "meshopt": true
+    }
+   ],
+   "instanceReady": true,
+   "status": "ready"
+  },
+  "untitled-plane-14m": {
+   "role": "ground-patch",
+   "lods": [
+    {
+     "file": "untitled-plane-14m/lod0.glb",
+     "tris": 66779,
+     "prims": 1,
+     "mats": 1,
+     "nodes": 1,
+     "kb": 452,
+     "meshopt": true
+    },
+    {
+     "file": "untitled-plane-14m/lod1.glb",
+     "tris": 16694,
+     "prims": 1,
+     "mats": 1,
+     "nodes": 1,
+     "kb": 127,
+     "meshopt": true
+    },
+    {
+     "file": "untitled-plane-14m/lod2.glb",
+     "tris": 4005,
+     "prims": 1,
+     "mats": 1,
+     "nodes": 1,
+     "kb": 35,
+     "meshopt": true
+    }
+   ],
+   "instanceReady": true,
+   "status": "ready"
+  },
+  "tree:fir_tree_01": {
+   "role": "tree",
+   "lods": [
+    {
+     "file": "models/trees/fir_tree_01_lod0.glb",
+     "tris": 105926,
+     "prims": 2,
+     "mats": 2,
+     "nodes": 1,
+     "kb": 5835,
+     "meshopt": false
+    },
+    {
+     "file": "models/trees/fir_tree_01_lod1.glb",
+     "tris": 15296,
+     "prims": 2,
+     "mats": 2,
+     "nodes": 1,
+     "kb": 789,
+     "meshopt": false
+    },
+    {
+     "file": "models/trees/fir_tree_01_lod2.glb",
+     "tris": 4558,
+     "prims": 2,
+     "mats": 2,
+     "nodes": 1,
+     "kb": 173,
+     "meshopt": true
+    }
+   ],
+   "instanceReady": true,
+   "status": "ready"
+  },
+  "tree:island_tree_02": {
+   "role": "tree",
+   "lods": [
+    {
+     "file": "models/trees/island_tree_02_lod0.glb",
+     "tris": 105916,
+     "prims": 2,
+     "mats": 2,
+     "nodes": 1,
+     "kb": 4275,
+     "meshopt": false
+    },
+    {
+     "file": "models/trees/island_tree_02_lod1.glb",
+     "tris": 10684,
+     "prims": 2,
+     "mats": 2,
+     "nodes": 1,
+     "kb": 429,
+     "meshopt": false
+    },
+    {
+     "file": "models/trees/island_tree_02_lod2.glb",
+     "tris": 3199,
+     "prims": 2,
+     "mats": 2,
+     "nodes": 1,
+     "kb": 93,
+     "meshopt": true
+    }
+   ],
+   "instanceReady": true,
+   "status": "ready"
+  },
+  "tree:tree_small_02": {
+   "role": "tree",
+   "lods": [
+    {
+     "file": "models/trees/tree_small_02_lod0.glb",
+     "tris": 103691,
+     "prims": 2,
+     "mats": 2,
+     "nodes": 1,
+     "kb": 4365,
+     "meshopt": false
+    },
+    {
+     "file": "models/trees/tree_small_02_lod1.glb",
+     "tris": 10198,
+     "prims": 2,
+     "mats": 2,
+     "nodes": 1,
+     "kb": 410,
+     "meshopt": false
+    },
+    {
+     "file": "models/trees/tree_small_02_lod2.glb",
+     "tris": 3052,
+     "prims": 2,
+     "mats": 2,
+     "nodes": 1,
+     "kb": 79,
+     "meshopt": true
+    }
+   ],
+   "instanceReady": true,
+   "status": "ready"
+  },
+  "boeing-787-dreamliner-cockpit": {
+   "status": "needs Blender (.blend only, not converted yet)",
+   "src": [
+    "Boeing+787+dreamliner+cockpit.blend"
+   ]
+  },
+  "cloud-alpha-maskesd": {
+   "status": "needs Blender (.blend only, not converted yet)",
+   "src": [
+    "cloud+plane.blend"
+   ]
+  }
+ }
+}

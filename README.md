@@ -2,6 +2,14 @@
 
 Contrail is a personal flight tracker for macOS, with a local web app, native WebKit wrapper, aircraft and ground-service models, and airport data tools.
 
+## Website and source download
+
+- Website: <https://jackpenna7-lab.github.io/contrail/>
+- Source code ZIP: <https://github.com/jackpenna7-lab/contrail/archive/refs/heads/main.zip>
+- Repository: <https://github.com/jackpenna7-lab/contrail>
+
+The hosted site uses the bundled web app in `docs/`. GitHub Pages is static hosting, so local API relays are unavailable there. Live flight data depends on the app's configured public data sources, and Cesium photorealistic tiles require your own private Cesium ion token.
+
 ## Run the web app
 
 From this folder, start the local server:
