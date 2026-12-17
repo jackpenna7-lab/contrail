@@ -80,3 +80,7 @@ Edit files in `src/`, run `npm run build`, and reload. The 3D engine and its art
 Aircraft positions: adsb.lol and adsb.fi (ODbL). Routes and aircraft info: adsbdb and hexdb. ACARS: airframes.io. Map: OpenFreeMap, OpenMapTiles, OpenStreetMap. 3D tiles: Google via Cesium ion. Third-party model and asset notices are kept alongside the relevant files.
 
 If Contrail is useful to you, a star helps other people find it.
+
+## License
+
+The code is released under the [MIT License](LICENSE). Bundled third-party assets, such as 3D models and textures, keep their own licenses.
